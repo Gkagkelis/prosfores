@@ -39,7 +39,7 @@ jobs:
         run: |
           git config user.name "prosfores-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/deals.json data/history.json data/images.json data/tree.json
+          git add data/deals.json data/history.json data/images.json data/tree.json data/status.json
           if git diff --cached --quiet; then
             echo "No changes."
             exit 0

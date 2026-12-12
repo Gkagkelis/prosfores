@@ -77,14 +77,17 @@ def sane(deal: dict) -> tuple[bool, str]:
 
 
 def clean(deal: dict) -> dict:
-    """Call only on a deal that passed sane(). The only place drop is set."""
+    """Call only on a deal that passed sane(). The only place drop and saving
+    (old - price, in euros) are set."""
     price = _num(deal.get("price"))
     old = _num(deal.get("old_price"))
     deal["price"] = price
     if old is None or price is None or old <= price:
         deal["old_price"] = None
         deal["drop"] = None
+        deal["saving"] = None
     else:
         deal["old_price"] = old
         deal["drop"] = drop_of(price, old)
+        deal["saving"] = round(old - price, 2)
     return deal

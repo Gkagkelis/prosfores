@@ -1,0 +1,14 @@
+# The site needs only index.html, assets/, the public data files and the
+# PWA/SEO files. Code, tests, SQL, docs and the price history are not served.
+*.py
+__pycache__/
+requirements.txt
+sources/
+tests/
+supabase/
+docs/
+.github/
+README.md
+data/history.json
+data/images.json
+data/private/

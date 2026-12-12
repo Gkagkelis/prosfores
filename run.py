@@ -33,6 +33,11 @@ DEALS_PATH = ROOT / "data" / "deals.json"
 HISTORY_PATH = ROOT / "data" / "history.json"
 IMAGES_PATH = ROOT / "data" / "images.json"
 TREE_PATH = ROOT / "data" / "tree.json"
+STATUS_PATH = ROOT / "data" / "status.json"
+PREMIUM_PATH = ROOT / "data" / "private" / "premium.json"   # gitignored: never published
+
+# Fields used for ranking only, never published.
+INTERNAL_FIELDS = ("seen_days",)
 SCRAPE_DEADLINE = 210   # no new source starts after this
 DEADLINE_SECONDS = 280  # image checks stop here; whole run stays under 5 minutes
 HISTORY_KEEP_DAYS = 60
@@ -113,12 +118,15 @@ def apply_history(merged: list[dict], history: dict, now: datetime) -> dict:
         h["last_seen"] = stamp
         pts = h["prices"]
         price = d.get("price")
+        if d.get("old_price") is not None:
+            d["ref"] = "source"           # reference price stated by the source
         if price is not None and d.get("old_price") is None:
             earlier = [p for day, p in pts if since <= day < today]
             if earlier and max(earlier) > price:
                 candidate = dict(d, old_price=max(earlier))
                 if validation.sane(candidate)[0]:  # same rules as a source's old price
                     d["old_price"] = candidate["old_price"]
+                    d["ref"] = "history"   # a higher price we recorded ourselves
                     validation.clean(d)
         if price is not None:
             if pts and pts[-1][0] == today:
@@ -126,6 +134,7 @@ def apply_history(merged: list[dict], history: dict, now: datetime) -> dict:
             else:
                 pts.append([today, price])
             del pts[:-HISTORY_MAX_POINTS]
+        d["seen_days"] = len(pts)
         if not d.get("published"):
             d["published"] = h["first_seen"]
     cutoff = (now - timedelta(days=HISTORY_KEEP_DAYS)).isoformat()
@@ -205,6 +214,63 @@ def audit(merged: list[dict], cross: list[dict], invalid_examples: dict[str, lis
         print(_row(d))
 
 
+def strip(d: dict) -> dict:
+    return {k: v for k, v in d.items() if k not in INTERNAL_FIELDS}
+
+
+def split_free(lists: list[dict], by_id: dict[str, dict]) -> tuple[list[dict], list[dict]]:
+    """The public file carries the first FREE_N of every list and, per list,
+    only the NUMBER of further (Premium) deals. Premium deals themselves are
+    never written to a published file."""
+    out, ids = [], []
+    for entry in lists:
+        subs = []
+        for sub in entry["subcategories"]:
+            subs.append({"name": sub["name"], "top": sub["top"][:rank.FREE_N],
+                         "locked": max(0, len(sub["top"]) - rank.FREE_N)})
+            ids += sub["top"][:rank.FREE_N]
+        out.append({"name": entry["name"], "top": entry["top"][:rank.FREE_N],
+                    "locked": max(0, len(entry["top"]) - rank.FREE_N), "subcategories": subs})
+        ids += entry["top"][:rank.FREE_N]
+    seen, public = set(), []
+    for i in ids:
+        if i not in seen:
+            seen.add(i)
+            public.append(by_id[i])
+    return out, public
+
+
+def source_status(now, status, raw, invalid, valid, merged, eligible, rejected, all_tree, tree, lists) -> dict:
+    """Source monitoring: which sources work, how many deals each stage keeps,
+    and which categories have too few qualifying deals."""
+    gaps = []
+    for cat, subs in all_tree.items():
+        if cat not in categories.MAIN_ORDER:
+            continue
+        for sub in subs:
+            n = tree.get(cat, {}).get(sub, 0)
+            if n < rank.TOP_N:
+                gaps.append({"category": cat, "subcategory": sub, "qualifying": n, "target": rank.TOP_N})
+    for cat in categories.MAIN_ORDER:
+        if cat not in tree:
+            gaps.append({"category": cat, "subcategory": None, "qualifying": 0, "target": rank.TOP_N})
+    return {
+        "updated": now.replace(microsecond=0).isoformat(),
+        "sources": status,
+        "pipeline": {
+            "found": len(raw),
+            "rejected_invalid": sum(invalid.values()),
+            "rejected_invalid_reasons": dict(invalid.most_common()),
+            "valid": len(valid),
+            "duplicates_merged": len(valid) - len(merged),
+            "unique": len(merged),
+            "eligible": len(eligible),
+            "not_selected_reasons": dict(rejected.most_common()),
+        },
+        "coverage_gaps": sorted(gaps, key=lambda g: (g["qualifying"], g["category"])),
+    }
+
+
 def write_json(path: Path, data) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(".tmp")
@@ -242,6 +308,7 @@ def main(argv: list[str] | None = None) -> int:
     history = load_json(HISTORY_PATH, {})
     history = apply_history(merged, history, now)
     lists, shown, rejected, eligible, tree = rank.select_lists(merged, now)
+    all_tree = categories.build_tree(merged)
 
     elapsed = time.monotonic() - started
     ok_sources = [s for s in status if s["ok"]]
@@ -266,7 +333,6 @@ def main(argv: list[str] | None = None) -> int:
     print(f"Εμφανίζονται:        {len(shown)}  (top {rank.TOP_N} ανά κατηγορία και υποκατηγορία)")
     print("=" * 72)
     print("Δέντρο κατηγοριών  (σύνολο μετά το merge / πέρασαν το κατώφλι)")
-    all_tree = categories.build_tree(merged)
     for cat, subs in all_tree.items():
         ok_subs = tree.get(cat, {})
         print(f"{cat:<28} {sum(subs.values()):>5} / {sum(ok_subs.values()):<5}")
@@ -291,6 +357,7 @@ def main(argv: list[str] | None = None) -> int:
     log.info("images: %d checked now, %d without image (host forbids hotlinking / not verified), %d shown",
              checked, dropped, sum(1 for d in shown if d.get("img")))
 
+    public_lists, public = split_free(lists, by_id)
     write_json(DEALS_PATH, {
         "updated": now.replace(microsecond=0).isoformat(),
         "stats": {
@@ -300,13 +367,18 @@ def main(argv: list[str] | None = None) -> int:
             "unique": len(merged),
             "eligible": len(eligible),
             "shown": len(shown),
+            "public": len(public),
             "top_n": rank.TOP_N,
+            "free_n": rank.FREE_N,
         },
         "sources": status,
-        "lists": lists,
-        "deals": shown,
+        "lists": public_lists,
+        "deals": [strip(d) for d in public],
     })
+    write_json(PREMIUM_PATH, {"updated": now.replace(microsecond=0).isoformat(),
+                              "lists": lists, "deals": [strip(d) for d in shown]})
     write_json(TREE_PATH, tree)
+    write_json(STATUS_PATH, source_status(now, status, raw, invalid, valid, merged, eligible, rejected, all_tree, tree, lists))
     write_json(HISTORY_PATH, history)
     write_json(IMAGES_PATH, image_cache)
     log.info("wrote %s (%d deals in %d categories), %s (%d ids), %s (%d images); total %.0fs",

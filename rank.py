@@ -1,4 +1,4 @@
-"""Clean -> fingerprint -> merge -> score -> top 7 per (sub)category -> why.
+"""Clean -> fingerprint -> merge -> score -> top 15 per (sub)category -> why.
 
 See README for the formulas.
 """
@@ -6,6 +6,7 @@ See README for the formulas.
 from __future__ import annotations
 
 import hashlib
+import math
 import re
 import unicodedata
 from collections import Counter
@@ -17,8 +18,9 @@ from categories import MAIN_ORDER as CATEGORY_ORDER, build_tree
 
 ATHENS = ZoneInfo("Europe/Athens")
 
-TOP_N = 7          # per category and per subcategory
-PER_SHOP = 2       # per list
+TOP_N = 15         # per category and per subcategory (fewer when fewer qualify)
+FREE_N = 5         # of those, published openly; the rest are Premium
+PER_SHOP = 4       # per list (was 2 of 7; keeps 15-long lists from one shop)
 MIN_DROP = 15.0
 MIN_SOURCES = 2
 # Vehicle discounts are a few thousand euros on 20-30k: 10% is a big offer.
@@ -216,15 +218,48 @@ def hours_since(published: str | None, now: datetime) -> float | None:
     return max(0.0, (now - ts).total_seconds() / 3600)
 
 
+def confidence(deal: dict) -> float:
+    """How much we trust the numbers of a deal, 0..1. Built only from facts
+    we hold; nothing is inferred.
+
+    reference price   0.35  the source states one (0.25 if it is a higher
+                            price we recorded ourselves in the last weeks)
+    tracked           0.15  we have seen the deal on 2+ days (0.05 on one)
+    several sites     0.15  2+ independent sites list it
+    shop named        0.10
+    expiry known      0.10
+    image verified    0.05
+    category exact    0.10  a real subcategory, not "Γενικά"
+    """
+    c = 0.0
+    if deal.get("old_price") is not None:
+        c += 0.35 if deal.get("ref") == "source" else 0.25
+    seen = deal.get("seen_days") or 0
+    c += 0.15 if seen >= 2 else 0.05 if seen == 1 else 0
+    c += 0.15 if deal.get("source_count", 1) >= 2 else 0
+    c += 0.10 if deal.get("shop") else 0
+    c += 0.10 if deal.get("expires") else 0
+    c += 0.05 if deal.get("img") else 0
+    c += 0.10 if deal.get("subcategory") not in (None, "", "Γενικά") else 0
+    return round(min(c, 1.0), 2)
+
+
 def score(deal: dict, now: datetime) -> float:
+    """0..100. The shown discount alone no longer decides: a 90% claim with
+    nothing behind it ranks below a well-documented 50%."""
     disc = min((deal.get("drop") or 0) / 80, 1)
+    saving = deal.get("saving") or 0
+    euros = min(math.log10(1 + saving) / math.log10(1 + 300), 1)  # 300€ saved = full marks
     cons = min(deal.get("source_count", 1) / 4, 1)
     pop = min((deal.get("votes") or 0) / 150, 1)
     hrs = hours_since(deal.get("published"), now)
     fresh = 0.0 if hrs is None else max(0.0, 1 - hrs / 48)
     left = days_left(deal, now.astimezone(ATHENS).date())
     urgent = 1 if left is not None and 0 <= left <= 2 else 0
-    s = 0.40 * disc + 0.22 * cons + 0.20 * pop + 0.12 * fresh + 0.06 * urgent
+    conf = confidence(deal)
+    deal["confidence"] = conf
+    s = (0.30 * disc + 0.15 * euros + 0.15 * conf + 0.15 * cons
+         + 0.10 * pop + 0.10 * fresh + 0.05 * urgent)
     return round(s * 100, 1)
 
 
@@ -312,7 +347,7 @@ def select_lists(merged: list[dict], now: datetime) -> tuple[list[dict], list[di
             entry["subcategories"].append({"name": sub, "top": [d["id"] for d in top]})
             shown.update((d["id"], d) for d in top)
         lists.append(entry)
-    rejected["δεν μπήκε σε κανένα top 7"] = len(eligible) - len(shown)
+    rejected[f"δεν μπήκε σε κανένα top {TOP_N}"] = len(eligible) - len(shown)
     return lists, list(shown.values()), rejected, eligible, tree
 
 

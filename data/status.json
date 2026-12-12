@@ -1,0 +1,364 @@
+{
+ "updated": "2026-12-12T23:03:21+02:00",
+ "sources": [
+  {
+   "source": "travelmania",
+   "ok": true,
+   "count": 11,
+   "error": null
+  },
+  {
+   "source": "lagonika",
+   "ok": false,
+   "count": 0,
+   "error": "RobotsDisallowed: robots.txt -> HTTP 403 (Cloudflare bot challenge)"
+  },
+  {
+   "source": "alepouditsa",
+   "ok": true,
+   "count": 445,
+   "error": null
+  },
+  {
+   "source": "tsibato",
+   "ok": true,
+   "count": 325,
+   "error": null
+  },
+  {
+   "source": "goldmall",
+   "ok": true,
+   "count": 227,
+   "error": null
+  },
+  {
+   "source": "happydeals",
+   "ok": true,
+   "count": 236,
+   "error": null
+  },
+  {
+   "source": "newsauto",
+   "ok": true,
+   "count": 7,
+   "error": null
+  },
+  {
+   "source": "efylladia",
+   "ok": true,
+   "count": 71,
+   "error": null
+  },
+  {
+   "source": "livedeal",
+   "ok": true,
+   "count": 10,
+   "error": null
+  },
+  {
+   "source": "kouponakis",
+   "ok": true,
+   "count": 20,
+   "error": null
+  }
+ ],
+ "pipeline": {
+  "found": 1352,
+  "rejected_invalid": 519,
+  "rejected_invalid_reasons": {
+   "χωρίς τιμή ή τιμή ≤ 0": 432,
+   "παλιά τιμή ≤ νέα": 55,
+   "δεκαδικό λάθος (παλιά = νέα × 10)": 24,
+   "αναλογία παλιά/νέα πάνω από το όριο της κατηγορίας": 6,
+   "παλιά τιμή > 10000 με φθηνή νέα": 2
+  },
+  "valid": 833,
+  "duplicates_merged": 40,
+  "unique": 793,
+  "eligible": 543,
+  "not_selected_reasons": {
+   "δεν μπήκε σε κανένα top 15": 210,
+   "έκπτωση <15% σε 1 μόνο site": 138,
+   "εκτός κατηγοριών (Άλλα)": 100,
+   "έκπτωση <5% σε 1 μόνο site": 12
+  }
+ },
+ "coverage_gaps": [
+  {
+   "category": "Βρέφη & Παιδιά",
+   "subcategory": null,
+   "qualifying": 0,
+   "target": 15
+  },
+  {
+   "category": "Καλλυντικά & Περιποίηση",
+   "subcategory": "Αντηλιακά",
+   "qualifying": 0,
+   "target": 15
+  },
+  {
+   "category": "Φαγητό",
+   "subcategory": "Delivery",
+   "qualifying": 0,
+   "target": 15
+  },
+  {
+   "category": "Αθλητισμός & Γυμναστική",
+   "subcategory": "Υπαίθρου",
+   "qualifying": 1,
+   "target": 15
+  },
+  {
+   "category": "Αυτοκίνητα & Μηχανές",
+   "subcategory": "Μηχανές & Σκούτερ",
+   "qualifying": 1,
+   "target": 15
+  },
+  {
+   "category": "Καλλυντικά & Περιποίηση",
+   "subcategory": "Σώμα",
+   "qualifying": 1,
+   "target": 15
+  },
+  {
+   "category": "Μόδα & Υπόδηση",
+   "subcategory": "Εσώρουχα",
+   "qualifying": 1,
+   "target": 15
+  },
+  {
+   "category": "Μόδα & Υπόδηση",
+   "subcategory": "Παιδικά",
+   "qualifying": 1,
+   "target": 15
+  },
+  {
+   "category": "Σούπερ Μάρκετ",
+   "subcategory": "Τρόφιμα",
+   "qualifying": 1,
+   "target": 15
+  },
+  {
+   "category": "Σούπερ Μάρκετ",
+   "subcategory": "Κατοικίδια",
+   "qualifying": 1,
+   "target": 15
+  },
+  {
+   "category": "Τεχνολογία & Ηλεκτρονικά",
+   "subcategory": "Smartwatches",
+   "qualifying": 1,
+   "target": 15
+  },
+  {
+   "category": "Τεχνολογία & Ηλεκτρονικά",
+   "subcategory": "Μεγάλες Συσκευές",
+   "qualifying": 1,
+   "target": 15
+  },
+  {
+   "category": "Αυτοκίνητα & Μηχανές",
+   "subcategory": "Ανταλλακτικά",
+   "qualifying": 2,
+   "target": 15
+  },
+  {
+   "category": "Καλλυντικά & Περιποίηση",
+   "subcategory": "Μαλλιά",
+   "qualifying": 2,
+   "target": 15
+  },
+  {
+   "category": "Καλλυντικά & Περιποίηση",
+   "subcategory": "Μακιγιάζ",
+   "qualifying": 2,
+   "target": 15
+  },
+  {
+   "category": "Καλλυντικά & Περιποίηση",
+   "subcategory": "Ξύρισμα",
+   "qualifying": 2,
+   "target": 15
+  },
+  {
+   "category": "Σούπερ Μάρκετ",
+   "subcategory": "Καφές & Τσάι",
+   "qualifying": 2,
+   "target": 15
+  },
+  {
+   "category": "Σπίτι & Κήπος",
+   "subcategory": "Οικιακή Φροντίδα",
+   "qualifying": 2,
+   "target": 15
+  },
+  {
+   "category": "Σπίτι & Κήπος",
+   "subcategory": "Κρεβάτι",
+   "qualifying": 2,
+   "target": 15
+  },
+  {
+   "category": "Ταξίδια",
+   "subcategory": "Κρουαζιέρες",
+   "qualifying": 2,
+   "target": 15
+  },
+  {
+   "category": "Τεχνολογία & Ηλεκτρονικά",
+   "subcategory": "Φωτογραφία",
+   "qualifying": 2,
+   "target": 15
+  },
+  {
+   "category": "Τεχνολογία & Ηλεκτρονικά",
+   "subcategory": "Τηλεοράσεις",
+   "qualifying": 2,
+   "target": 15
+  },
+  {
+   "category": "Υγεία & Φαρμακείο",
+   "subcategory": "Οδοντιατρικά",
+   "qualifying": 2,
+   "target": 15
+  },
+  {
+   "category": "Υγεία & Φαρμακείο",
+   "subcategory": "Ιατρικά Όργανα",
+   "qualifying": 2,
+   "target": 15
+  },
+  {
+   "category": "Καλλυντικά & Περιποίηση",
+   "subcategory": "Πρόσωπο",
+   "qualifying": 3,
+   "target": 15
+  },
+  {
+   "category": "Καλλυντικά & Περιποίηση",
+   "subcategory": "Αρώματα",
+   "qualifying": 3,
+   "target": 15
+  },
+  {
+   "category": "Τεχνολογία & Ηλεκτρονικά",
+   "subcategory": "Υπολογιστές & Laptops",
+   "qualifying": 3,
+   "target": 15
+  },
+  {
+   "category": "Υγεία & Φαρμακείο",
+   "subcategory": "Οπτικά & Φακοί",
+   "qualifying": 3,
+   "target": 15
+  },
+  {
+   "category": "Καλλυντικά & Περιποίηση",
+   "subcategory": "Νύχια",
+   "qualifying": 4,
+   "target": 15
+  },
+  {
+   "category": "Σπίτι & Κήπος",
+   "subcategory": "Εργαλεία",
+   "qualifying": 4,
+   "target": 15
+  },
+  {
+   "category": "Σπίτι & Κήπος",
+   "subcategory": "Κήπος & Βεράντα",
+   "qualifying": 4,
+   "target": 15
+  },
+  {
+   "category": "Σπίτι & Κήπος",
+   "subcategory": "Κουζινικά",
+   "qualifying": 4,
+   "target": 15
+  },
+  {
+   "category": "Τεχνολογία & Ηλεκτρονικά",
+   "subcategory": "Ήχος & Ηχεία",
+   "qualifying": 5,
+   "target": 15
+  },
+  {
+   "category": "Φαγητό",
+   "subcategory": "Καφέ & Γλυκά",
+   "qualifying": 5,
+   "target": 15
+  },
+  {
+   "category": "Αυτοκίνητα & Μηχανές",
+   "subcategory": "Αξεσουάρ",
+   "qualifying": 6,
+   "target": 15
+  },
+  {
+   "category": "Μόδα & Υπόδηση",
+   "subcategory": "Ανδρικά",
+   "qualifying": 7,
+   "target": 15
+  },
+  {
+   "category": "Υπηρεσίες & Μασάζ",
+   "subcategory": "Σεμινάρια",
+   "qualifying": 7,
+   "target": 15
+  },
+  {
+   "category": "Μόδα & Υπόδηση",
+   "subcategory": "Τσάντες & Αξεσουάρ",
+   "qualifying": 8,
+   "target": 15
+  },
+  {
+   "category": "Τεχνολογία & Ηλεκτρονικά",
+   "subcategory": "Μικροσυσκευές",
+   "qualifying": 8,
+   "target": 15
+  },
+  {
+   "category": "Μόδα & Υπόδηση",
+   "subcategory": "Κοσμήματα & Ρολόγια",
+   "qualifying": 9,
+   "target": 15
+  },
+  {
+   "category": "Τεχνολογία & Ηλεκτρονικά",
+   "subcategory": "Gaming",
+   "qualifying": 10,
+   "target": 15
+  },
+  {
+   "category": "Υπηρεσίες & Μασάζ",
+   "subcategory": "Κομμωτήριο",
+   "qualifying": 11,
+   "target": 15
+  },
+  {
+   "category": "Υπηρεσίες & Μασάζ",
+   "subcategory": "Διασκέδαση",
+   "qualifying": 12,
+   "target": 15
+  },
+  {
+   "category": "Υπηρεσίες & Μασάζ",
+   "subcategory": "Νύχια",
+   "qualifying": 12,
+   "target": 15
+  },
+  {
+   "category": "Ταξίδια",
+   "subcategory": "Οργανωμένες Διακοπές",
+   "qualifying": 14,
+   "target": 15
+  },
+  {
+   "category": "Υπηρεσίες & Μασάζ",
+   "subcategory": "Ιατρικές Υπηρεσίες",
+   "qualifying": 14,
+   "target": 15
+  }
+ ]
+}
