@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Οι 7 καλύτερες προσφορές σε κάθε κατηγορία</title>
+<meta name="description" content="Κάθε μέρα μαζεύουμε προσφορές από ελληνικά site, πετάμε τις διπλές και τις μέτριες, και κρατάμε τις 7 καλύτερες σε κάθε κατηγορία και υποκατηγορία.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>Οι 7 καλύτερες σε κάθε κατηγορία</h1>
+    <p class="lead">Μαζεύουμε χιλιάδες προσφορές. Σε κάθε κατηγορία και υποκατηγορία κρατάμε μόνο τις 7 καλύτερες.</p>
+    <p class="updated" id="updated">Φόρτωση…</p>
+  </div>
+</header>
+
+<nav class="controls wrap" id="controls" aria-label="Φίλτρα">
+  <div class="filters">
+    <div class="chips" id="chips" role="group" aria-label="Κατηγορίες"></div>
+    <div class="chips subchips" id="subchips" role="group" aria-label="Υποκατηγορίες" hidden></div>
+  </div>
+  <label class="sort">
+    <span>Ταξινόμηση</span>
+    <select id="sort">
+      <option value="score">Βαθμολογία</option>
+      <option value="drop">Μεγαλύτερη έκπτωση</option>
+      <option value="new">Νεότερες</option>
+      <option value="expiring">Λήγουν σύντομα</option>
+    </select>
+  </label>
+</nav>
+
+<main class="wrap">
+  <p class="empty" id="empty" hidden></p>
+  <div id="lists"></div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Δεν πουλάμε τίποτα. Δεν έχουμε affiliate links. Οι τιμές καταγράφονται αυτόματα — επαλήθευσε πριν αγοράσεις.</p>
+    <p id="foot-date"></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  var TZ = "Europe/Athens";
+  var money = new Intl.NumberFormat("el-GR", { style: "currency", currency: "EUR" });
+  var state = { tree: {}, lists: [], byId: {}, category: "", sub: "", sort: "score" };
+
+  var $ = function (id) { return document.getElementById(id); };
+
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== undefined && text !== null) n.textContent = text;
+    return n;
+  }
+
+  function fmtDateTime(iso) {
+    var d = new Date(iso);
+    var day = new Intl.DateTimeFormat("el-GR", { timeZone: TZ, day: "2-digit", month: "2-digit" }).format(d);
+    var time = new Intl.DateTimeFormat("el-GR", { timeZone: TZ, hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(d);
+    return day + ", " + time;
+  }
+
+  function expiresTime(d) {          // "31/12/2026" -> sortable number
+    if (!d.expires) return Infinity;
+    var p = d.expires.split("/");
+    return new Date(+p[2], +p[1] - 1, +p[0]).getTime();
+  }
+
+  var SORTERS = {
+    score: function (a, b) { return b.score - a.score; },
+    drop: function (a, b) { return (b.drop || 0) - (a.drop || 0) || b.score - a.score; },
+    "new": function (a, b) { return (Date.parse(b.published) || 0) - (Date.parse(a.published) || 0); },
+    expiring: function (a, b) { return expiresTime(a) - expiresTime(b) || b.score - a.score; }
+  };
+
+  function safeUrl(u) {
+    return /^https:\/\//i.test(u || "") ? u : null;
+  }
+
+  function label(d) {
+    return d.subcategory && d.subcategory !== "Γενικά" ? d.subcategory : d.category;
+  }
+
+  function card(d) {
+    var li = el("li", "card");
+
+    var media = el("div", "media");
+    var img = safeUrl(d.img);
+    if (img) {
+      var im = document.createElement("img");
+      im.src = img;
+      im.alt = "";
+      im.loading = "lazy";
+      im.decoding = "async";
+      im.referrerPolicy = "no-referrer";
+      im.addEventListener("error", function () { media.classList.add("noimg"); im.remove(); });
+      media.appendChild(im);
+    } else {
+      media.classList.add("noimg");
+    }
+    media.appendChild(el("span", "ph", label(d)));
+    var badges = el("div", "badges");
+    if (d.drop) badges.appendChild(el("span", "badge drop", "-" + Math.round(d.drop) + "%"));
+    var sc = el("span", "badge score", "★ " + d.score.toFixed(0));
+    sc.title = "Βαθμολογία " + d.score + "/100";
+    badges.appendChild(sc);
+    media.appendChild(badges);
+    li.appendChild(media);
+
+    var body = el("div", "body");
+    var meta = el("p", "meta");
+    meta.appendChild(el("span", "cat", label(d)));
+    if (d.shop) meta.appendChild(el("span", "shop", d.shop));
+    body.appendChild(meta);
+    body.appendChild(el("h3", "title", d.title));
+
+    var price = el("p", "price");
+    price.appendChild(el("strong", null, money.format(d.price)));
+    if (d.old_price) {
+      var s = el("s", null, money.format(d.old_price));
+      s.setAttribute("aria-label", "αρχική τιμή " + money.format(d.old_price));
+      price.appendChild(s);
+    }
+    body.appendChild(price);
+
+    body.appendChild(el("p", "why", d.why));
+    var names = (d.sources || []).join(", ");
+    body.appendChild(el("p", "where", "σε " + d.source_count + " site: " + names));
+    if (d.expires) body.appendChild(el("p", "exp", "Λήξη: " + d.expires));
+
+    var href = safeUrl(d.url);
+    if (href) {
+      var a = el("a", "cta", "Δες την προσφορά");
+      a.href = href;
+      a.target = "_blank";
+      a.rel = "noopener";
+      body.appendChild(a);
+    }
+    li.appendChild(body);
+    return li;
+  }
+
+  function deals(ids) {
+    return ids.map(function (id) { return state.byId[id]; })
+              .filter(Boolean).sort(SORTERS[state.sort]);
+  }
+
+  // one titled block of up to 7 cards; "more" opens that category/subcategory
+  function section(title, ids, level, more) {
+    var list = deals(ids);
+    if (!list.length) return null;
+    var sec = el("section", "block " + level);
+    var head = el("div", "block-head");
+    var h = el(level === "cat" ? "h2" : "h3", null, title);
+    h.appendChild(el("span", "n", "top " + list.length));
+    head.appendChild(h);
+    if (more) {
+      var b = el("button", "more", more.label);
+      b.type = "button";
+      b.addEventListener("click", function () { go(more.category, more.sub); });
+      head.appendChild(b);
+    }
+    sec.appendChild(head);
+    var grid = el("ol", "grid");
+    list.forEach(function (d) { grid.appendChild(card(d)); });
+    sec.appendChild(grid);
+    return sec;
+  }
+
+  function current() {
+    for (var i = 0; i < state.lists.length; i++) {
+      if (state.lists[i].name === state.category) return state.lists[i];
+    }
+    return null;
+  }
+
+  function render() {
+    var box = $("lists");
+    var blocks = [];
+    var cat = current();
+    if (!cat) {
+      state.lists.forEach(function (c) {
+        var subs = (c.subcategories || []).length;
+        blocks.push(section(c.name, c.top, "cat",
+          subs > 1 ? { label: subs + " υποκατηγορίες →", category: c.name, sub: "" } : null));
+      });
+    } else if (state.sub) {
+      (cat.subcategories || []).forEach(function (s) {
+        if (s.name === state.sub) blocks.push(section(cat.name + " · " + s.name, s.top, "cat", null));
+      });
+    } else {
+      blocks.push(section("Top 7 σε όλη την κατηγορία", cat.top, "cat", null));
+      (cat.subcategories || []).forEach(function (s) {
+        blocks.push(section(s.name, s.top, "sub", null));
+      });
+    }
+    blocks = blocks.filter(Boolean);
+    box.replaceChildren.apply(box, blocks);
+
+    var empty = $("empty");
+    empty.hidden = blocks.length > 0;
+    if (!blocks.length) empty.textContent = "Καμία προσφορά δεν πέρασε το κατώφλι εδώ σήμερα.";
+
+    Array.prototype.forEach.call(document.querySelectorAll("#chips .chip"), function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.cat === state.category));
+    });
+    subchips(cat);
+  }
+
+  function chip(label, n, pressed, onClick) {
+    var b = el("button", "chip", label);
+    b.type = "button";
+    if (n !== null) b.appendChild(el("span", "n", String(n)));
+    b.setAttribute("aria-pressed", String(pressed));
+    b.addEventListener("click", onClick);
+    return b;
+  }
+
+  function subchips(cat) {
+    var box = $("subchips");
+    if (!cat || !(cat.subcategories || []).length) {
+      box.hidden = true;
+      box.replaceChildren();
+      return;
+    }
+    var items = [chip("Top 7 κατηγορίας", null, !state.sub, function () { go(cat.name, ""); })];
+    cat.subcategories.forEach(function (s) {
+      items.push(chip(s.name, s.top.length, state.sub === s.name, function () { go(cat.name, s.name); }));
+    });
+    box.replaceChildren.apply(box, items);
+    box.hidden = false;
+  }
+
+  function go(category, sub) {
+    state.category = category;
+    state.sub = sub;
+    render();
+    var top = $("lists").getBoundingClientRect().top + window.pageYOffset - $("controls").offsetHeight - 8;
+    if (window.pageYOffset > top) window.scrollTo(0, top);
+  }
+
+  function chips() {
+    var box = $("chips");
+    var make = function (label, cat) {
+      var b = chip(label, null, false, function () { go(cat, ""); });
+      b.dataset.cat = cat;
+      return b;
+    };
+    box.appendChild(make("Όλες", ""));
+    state.lists.forEach(function (c) { box.appendChild(make(c.name, c.name)); });
+  }
+
+  // tree.json lists only the categories and subcategories that have deals
+  // on the page today, in display order; everything else stays hidden.
+  function ordered(lists, tree) {
+    var byName = {};
+    lists.forEach(function (c) { if (c && c.name && c.top) byName[c.name] = c; });
+    return Object.keys(tree).filter(function (name) { return byName[name]; }).map(function (name) {
+      var c = byName[name];
+      var subs = {};
+      (c.subcategories || []).forEach(function (s) { if (s.top && s.top.length) subs[s.name] = s; });
+      return {
+        name: name,
+        top: c.top,
+        subcategories: Object.keys(tree[name]).filter(function (s) { return subs[s]; })
+          .map(function (s) { return subs[s]; })
+      };
+    });
+  }
+
+  function start(data, tree) {
+    (data.deals || []).forEach(function (d) {
+      if (d && d.id && d.title && d.price != null) state.byId[d.id] = d;
+    });
+    state.tree = tree || {};
+    state.lists = ordered(data.lists || [], state.tree);
+    var shown = Object.keys(state.byId).length;
+    var when = data.updated ? fmtDateTime(data.updated) : "—";
+    $("updated").textContent = "Τελευταία ενημέρωση: " + when;
+    $("foot-date").textContent = "Ενημέρωση: " + when + " · " + shown + " προσφορές" +
+      (data.stats ? " από " + data.stats.found + " που βρέθηκαν" : "");
+    chips();
+    render();
+  }
+
+  $("sort").addEventListener("change", function (e) { state.sort = e.target.value; render(); });
+
+  function getJSON(path) {
+    return fetch(path, { cache: "no-cache" }).then(function (r) {
+      if (!r.ok) throw new Error(path + " " + r.status);
+      return r.json();
+    });
+  }
+
+  Promise.all([getJSON("data/deals.json"), getJSON("data/tree.json")])
+    .then(function (res) { start(res[0], res[1]); })
+    .catch(function () {
+      $("updated").textContent = "Δεν ήταν δυνατή η φόρτωση των προσφορών.";
+      var empty = $("empty");
+      empty.hidden = false;
+      empty.textContent = "Δοκίμασε ξανά σε λίγο.";
+    });
+})();
+</script>
+</body>
+</html>

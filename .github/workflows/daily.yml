@@ -1,0 +1,48 @@
+name: daily-deals
+
+on:
+  schedule:
+    - cron: "0 10 * * *"   # 10:00 UTC = 12:00 Greece (winter), 13:00 (summer)
+  workflow_dispatch: {}     # "Run workflow" button for a manual run
+
+permissions:
+  contents: write           # commit data/deals.json + data/history.json
+
+concurrency:
+  group: daily-deals
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Scrape, merge, score
+        env:
+          # Contact sent in the User-Agent. Set it under
+          # Settings > Secrets and variables > Actions > Variables > PROSFORES_CONTACT
+          # (an e-mail); falls back to this repository's URL.
+          PROSFORES_CONTACT: ${{ vars.PROSFORES_CONTACT || format('{0}/{1}', github.server_url, github.repository) }}
+        run: python run.py
+
+      - name: Commit results
+        run: |
+          git config user.name "prosfores-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/deals.json data/history.json data/images.json data/tree.json
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git commit -m "deals: $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push
