@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T03:31:07+02:00",
+ "updated": "2026-12-15T09:14:56+02:00",
  "stats": {
-  "found": 1240,
-  "invalid": 421,
-  "merged_duplicates": 37,
-  "unique": 782,
-  "eligible": 433,
+  "found": 1335,
+  "invalid": 519,
+  "merged_duplicates": 35,
+  "unique": 781,
+  "eligible": 431,
   "shown": 245,
   "top_n": 7
  },
@@ -13,7 +13,7 @@
   {
    "source": "travelmania",
    "ok": true,
-   "count": 9,
+   "count": 7,
    "error": null
   },
   {
@@ -25,7 +25,7 @@
   {
    "source": "alepouditsa",
    "ok": true,
-   "count": 436,
+   "count": 435,
    "error": null
   },
   {
@@ -37,7 +37,7 @@
   {
    "source": "goldmall",
    "ok": true,
-   "count": 227,
+   "count": 225,
    "error": null
   },
   {
@@ -54,28 +54,28 @@
   },
   {
    "source": "efylladia",
-   "ok": false,
-   "count": 0,
-   "error": "time budget exhausted"
+   "ok": true,
+   "count": 71,
+   "error": null
   },
   {
    "source": "livedeal",
-   "ok": false,
-   "count": 0,
-   "error": "time budget exhausted"
+   "ok": true,
+   "count": 11,
+   "error": null
   },
   {
    "source": "kouponakis",
-   "ok": false,
-   "count": 0,
-   "error": "time budget exhausted"
+   "ok": true,
+   "count": 18,
+   "error": null
   }
  ],
  "lists": [
   {
    "name": "Τεχνολογία & Ηλεκτρονικά",
    "top": [
-    "4f800d33c014",
+    "76c49cf9f00f",
     "d1952582664b",
     "5847ab98fc68",
     "5b40672c701b",
@@ -87,7 +87,7 @@
     {
      "name": "Smartphones & Tablets",
      "top": [
-      "4f800d33c014",
+      "76c49cf9f00f",
       "5847ab98fc68",
       "ff7dd3af72c8",
       "8a9b07ba05d8"
@@ -168,25 +168,25 @@
   {
    "name": "Σπίτι & Κήπος",
    "top": [
+    "9a212bba50a9",
+    "2609bf35467a",
     "987b46b41397",
-    "1bc0c4ac1ef5",
-    "225a0c5a65cf",
     "ec33a90fab2a",
+    "1bc0c4ac1ef5",
     "c6c8306174e1",
-    "b2c810028dff",
-    "a33f4790735e"
+    "b2c810028dff"
    ],
    "subcategories": [
     {
      "name": "Έπιπλα & Διακόσμηση",
      "top": [
+      "9a212bba50a9",
+      "2609bf35467a",
       "987b46b41397",
       "1bc0c4ac1ef5",
-      "225a0c5a65cf",
       "c6c8306174e1",
       "b2c810028dff",
-      "a33f4790735e",
-      "283c95f2e590"
+      "a33f4790735e"
      ]
     },
     {
@@ -223,43 +223,42 @@
   {
    "name": "Μόδα & Υπόδηση",
    "top": [
-    "3eca42108b89",
-    "ca64013ca5fd",
-    "aed078f0d686",
-    "87d57df87b69",
-    "58cf0a7ec5aa",
-    "d48e02cce013",
-    "ca31689a3329"
+    "7ca66824b2b0",
+    "c7ca407a4ccc",
+    "973179a00081",
+    "f36c4be89b2f",
+    "600b1e282d82",
+    "76782814822c",
+    "ffaa7480f769"
    ],
    "subcategories": [
     {
      "name": "Γυναικεία",
      "top": [
+      "7ca66824b2b0",
+      "c7ca407a4ccc",
+      "f36c4be89b2f",
+      "600b1e282d82",
       "3eca42108b89",
-      "ca64013ca5fd",
-      "aed078f0d686",
-      "d48e02cce013",
       "ca31689a3329",
-      "2162b271807f",
-      "0b8112e9cffd"
+      "2162b271807f"
      ]
     },
     {
      "name": "Κοσμήματα & Ρολόγια",
      "top": [
+      "ffaa7480f769",
       "04d26aa7010b",
       "bd80b80629a7",
-      "97d0ffb0efad",
       "d6512991f57a",
       "8a506249c62f",
       "6de5515637c4",
-      "8ab98daed0c7"
+      "97d0ffb0efad"
      ]
     },
     {
      "name": "Παπούτσια",
      "top": [
-      "87d57df87b69",
       "879a8ea803d2",
       "030793a436bc",
       "6e7f0e0f8e26",
@@ -267,10 +266,20 @@
      ]
     },
     {
+     "name": "Τσάντες & Αξεσουάρ",
+     "top": [
+      "76782814822c",
+      "814f7b1a41b1",
+      "a27679ea02a9",
+      "c6a95f3d980f",
+      "a0cf1f790304",
+      "85834eeb361d"
+     ]
+    },
+    {
      "name": "Ανδρικά",
      "top": [
       "6adc2037d498",
-      "e462d3fd9abd",
       "7e3c87fabeb1",
       "42c7a4038710",
       "3fb810d9c9fb",
@@ -279,18 +288,9 @@
      ]
     },
     {
-     "name": "Τσάντες & Αξεσουάρ",
-     "top": [
-      "c6a95f3d980f",
-      "a27679ea02a9",
-      "a0cf1f790304",
-      "85834eeb361d"
-     ]
-    },
-    {
      "name": "Εσώρουχα",
      "top": [
-      "58cf0a7ec5aa",
+      "973179a00081",
       "beca513c801a"
      ]
     },
@@ -307,11 +307,11 @@
    "top": [
     "6f94d23ef05c",
     "87a63530d232",
-    "d2f5c3ce392f",
-    "a56671ebdf2a",
     "bdc3587524d8",
+    "d2f5c3ce392f",
     "617246aa4331",
-    "558453c73628"
+    "558453c73628",
+    "ecb4673ad739"
    ],
    "subcategories": [
     {
@@ -319,11 +319,11 @@
      "top": [
       "6f94d23ef05c",
       "87a63530d232",
-      "d2f5c3ce392f",
-      "a56671ebdf2a",
       "bdc3587524d8",
+      "d2f5c3ce392f",
       "70d90bc0a3c1",
-      "bcc4be8f11fe"
+      "bcc4be8f11fe",
+      "646783bb18d0"
      ]
     },
     {
@@ -352,7 +352,8 @@
       "617246aa4331",
       "558453c73628",
       "ecb4673ad739",
-      "227819279de2"
+      "227819279de2",
+      "b8c325ce8629"
      ]
     },
     {
@@ -432,14 +433,6 @@
      ]
     },
     {
-     "name": "Τρόφιμα",
-     "top": [
-      "42a2de411598",
-      "10491961f231",
-      "3981726595e0"
-     ]
-    },
-    {
      "name": "Ποτά",
      "top": [
       "08e8fc5f2569",
@@ -451,6 +444,13 @@
      "top": [
       "5ca135462ec3",
       "69f867cd47b9"
+     ]
+    },
+    {
+     "name": "Τρόφιμα",
+     "top": [
+      "10491961f231",
+      "3981726595e0"
      ]
     }
    ]
@@ -486,16 +486,16 @@
    "top": [
     "c53ecbe177ae",
     "7ebe23cf31cb",
-    "2ab16127150e",
-    "41c770cc9122"
+    "41c770cc9122",
+    "2ab16127150e"
    ],
    "subcategories": [
     {
      "name": "Ποδήλατα & Πατίνια",
      "top": [
       "c53ecbe177ae",
-      "2ab16127150e",
-      "41c770cc9122"
+      "41c770cc9122",
+      "2ab16127150e"
      ]
     },
     {
@@ -513,9 +513,9 @@
     "11eb53f9b3fc",
     "cbfe543f2d75",
     "b5722c100d7c",
+    "a505711f5c08",
     "b42dcdf898f9",
-    "03bcfd58b86b",
-    "6762e92ff100"
+    "03bcfd58b86b"
    ],
    "subcategories": [
     {
@@ -524,10 +524,10 @@
       "11eb53f9b3fc",
       "cbfe543f2d75",
       "b5722c100d7c",
+      "a505711f5c08",
       "b42dcdf898f9",
       "03bcfd58b86b",
-      "48cbc23a90c7",
-      "e672e1af65bd"
+      "48cbc23a90c7"
      ]
     },
     {
@@ -636,13 +636,13 @@
   {
    "name": "Υπηρεσίες & Μασάζ",
    "top": [
-    "9be1e6e632cd",
     "ae9918cc0086",
+    "9be1e6e632cd",
+    "e0461e52d72c",
+    "427141514db2",
     "4e0f634f7f74",
     "850ddfb6f76d",
-    "ba64931f50a3",
-    "ab8ce85990f3",
-    "7f8ed6a11ff4"
+    "ab8ce85990f3"
    ],
    "subcategories": [
     {
@@ -650,11 +650,11 @@
      "top": [
       "68516e304df6",
       "571dfa4e825e",
+      "e0461e52d72c",
       "850ddfb6f76d",
       "ba64931f50a3",
       "7f8ed6a11ff4",
-      "38b8ff2d6ea8",
-      "e5ac7a33d17b"
+      "38b8ff2d6ea8"
      ]
     },
     {
@@ -670,27 +670,27 @@
      ]
     },
     {
-     "name": "Διασκέδαση",
-     "top": [
-      "2fa045ff092c",
-      "e16b7dd96800",
-      "976ee3dfec99",
-      "92bf91f1d9e6",
-      "36df5e84eeff",
-      "8aa5261d6523",
-      "ad48e28a0ed6"
-     ]
-    },
-    {
      "name": "Κομμωτήριο",
      "top": [
+      "427141514db2",
       "f4361e3a5adb",
       "1bbcf8b99e8e",
       "14fa45281fb7",
       "48dc91e46201",
       "a5945b03c7f6",
-      "3ae104a18f7e",
-      "61c1e6f4fea7"
+      "3ae104a18f7e"
+     ]
+    },
+    {
+     "name": "Διασκέδαση",
+     "top": [
+      "2fa045ff092c",
+      "976ee3dfec99",
+      "92bf91f1d9e6",
+      "36df5e84eeff",
+      "8aa5261d6523",
+      "ad48e28a0ed6",
+      "ac976745a434"
      ]
     },
     {
@@ -727,21 +727,21 @@
    "name": "Φαγητό",
    "top": [
     "f41162e4570e",
-    "b81d276b0610",
     "b2d0eb85119c",
+    "b81d276b0610",
     "33244af5abb6",
-    "6d3450501f1d",
     "6045f8af9ce9",
-    "f463d0d031b4"
+    "f463d0d031b4",
+    "6d3450501f1d"
    ],
    "subcategories": [
     {
      "name": "Εστιατόρια",
      "top": [
       "33244af5abb6",
-      "6d3450501f1d",
       "6045f8af9ce9",
       "f463d0d031b4",
+      "6d3450501f1d",
       "29290d2d3cf6",
       "763ef8f80a36",
       "ed26f7dec98d"
@@ -761,8 +761,8 @@
      "name": "Ποτά & Bars",
      "top": [
       "f41162e4570e",
-      "b81d276b0610",
-      "b2d0eb85119c"
+      "b2d0eb85119c",
+      "b81d276b0610"
      ]
     }
    ]
@@ -770,25 +770,25 @@
  ],
  "deals": [
   {
-   "id": "4f800d33c014",
-   "title": "Θήκη Case-Mate Tough Print Case Cloud 9 iPhone 13 Pro (CM047476)",
-   "url": "https://www.alepouditsa.gr/katastimata/the-istore-gr/thiki-case-mate-tough-print-case-cloud-9-iphone-13-pro-cm047476-8292/",
-   "img": "https://the-istore.gr/wp-content/uploads/2023/03/13Pro_CaseMateOceanMarbleCloud9-1.jpg",
+   "id": "76c49cf9f00f",
+   "title": "Θήκη Devia Polka Series White iPhone 15 Pro",
+   "url": "https://www.alepouditsa.gr/katastimata/the-istore-gr/thiki-devia-polka-series-white-iphone-15-pro-8295/",
+   "img": "https://the-istore.gr/wp-content/uploads/2023/09/15ProMax_DeviaPolkaWhiteSeriesMagsafe.jpg",
    "shop": "The iStore.gr",
    "category": "Τεχνολογία & Ηλεκτρονικά",
    "subcategory": "Smartphones & Tablets",
-   "price": 5.9,
-   "old_price": 34.9,
-   "drop": 83,
+   "price": 4.9,
+   "old_price": 23.9,
+   "drop": 79,
    "votes": 0,
-   "published": "2026-12-14T03:31:07+02:00",
+   "published": "2026-12-15T09:14:56+02:00",
    "expires": null,
    "sources": [
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 57.5,
-   "why": "σε 1 site · -83%"
+   "score": 57.0,
+   "why": "σε 1 site · -79%"
   },
   {
    "id": "d1952582664b",
@@ -803,13 +803,13 @@
    "drop": 78,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 55.0,
-   "why": "σε 1 site · -78% · λήγει σήμερα"
+   "score": 50.5,
+   "why": "σε 1 site · -78% · λήγει αύριο"
   },
   {
    "id": "5847ab98fc68",
@@ -824,13 +824,13 @@
    "drop": 71,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 51.5,
-   "why": "σε 1 site · -71% · λήγει σήμερα"
+   "score": 47.0,
+   "why": "σε 1 site · -71% · λήγει αύριο"
   },
   {
    "id": "5b40672c701b",
@@ -850,7 +850,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 50.0,
+   "score": 45.5,
    "why": "σε 1 site · -87%"
   },
   {
@@ -871,7 +871,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 50.0,
+   "score": 45.5,
    "why": "σε 1 site · -85%"
   },
   {
@@ -892,7 +892,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 50.0,
+   "score": 45.5,
    "why": "σε 1 site · -85%"
   },
   {
@@ -913,7 +913,7 @@
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 50.0,
+   "score": 45.5,
    "why": "σε 1 site · -80%"
   },
   {
@@ -934,7 +934,7 @@
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 49.5,
+   "score": 45.0,
    "why": "σε 1 site · -79%"
   },
   {
@@ -950,13 +950,13 @@
    "drop": 39,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 35.5,
-   "why": "σε 1 site · -39% · λήγει σήμερα"
+   "score": 31.0,
+   "why": "σε 1 site · -39% · λήγει αύριο"
   },
   {
    "id": "3863a6749400",
@@ -971,13 +971,13 @@
    "drop": 56,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 44.0,
-   "why": "σε 1 site · -56% · λήγει σήμερα"
+   "score": 39.5,
+   "why": "σε 1 site · -56% · λήγει αύριο"
   },
   {
    "id": "0fc740c61c2e",
@@ -992,13 +992,13 @@
    "drop": 40,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 36.0,
-   "why": "σε 1 site · -40% · λήγει σήμερα"
+   "score": 31.5,
+   "why": "σε 1 site · -40% · λήγει αύριο"
   },
   {
    "id": "ee80dab58d55",
@@ -1018,7 +1018,7 @@
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 31.0,
+   "score": 26.5,
    "why": "σε 1 site · -42%"
   },
   {
@@ -1039,7 +1039,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 31.0,
+   "score": 26.5,
    "why": "σε 1 site · -42%"
   },
   {
@@ -1060,7 +1060,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 31.0,
+   "score": 26.5,
    "why": "σε 1 site · -42%"
   },
   {
@@ -1081,7 +1081,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 30.5,
+   "score": 26.0,
    "why": "σε 1 site · -41%"
   },
   {
@@ -1102,7 +1102,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 44.0,
+   "score": 39.5,
    "why": "σε 1 site · -68%"
   },
   {
@@ -1118,13 +1118,13 @@
    "drop": 33,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 32.5,
-   "why": "σε 1 site · -33% · λήγει σήμερα"
+   "score": 28.0,
+   "why": "σε 1 site · -33% · λήγει αύριο"
   },
   {
    "id": "f63c60209d18",
@@ -1139,13 +1139,13 @@
    "drop": 49,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 40.5,
-   "why": "σε 1 site · -49% · λήγει σήμερα"
+   "score": 36.0,
+   "why": "σε 1 site · -49% · λήγει αύριο"
   },
   {
    "id": "45ee0efe6f2a",
@@ -1165,7 +1165,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 40.0,
+   "score": 35.5,
    "why": "σε 1 site · -60%"
   },
   {
@@ -1181,13 +1181,13 @@
    "drop": 40,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 36.0,
-   "why": "σε 1 site · -40% · λήγει σήμερα"
+   "score": 31.5,
+   "why": "σε 1 site · -40% · λήγει αύριο"
   },
   {
    "id": "60b8e096233a",
@@ -1207,7 +1207,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 48.5,
+   "score": 44.0,
    "why": "σε 1 site · -77%"
   },
   {
@@ -1223,13 +1223,13 @@
    "drop": 40,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 36.0,
-   "why": "σε 1 site · -40% · λήγει σήμερα"
+   "score": 31.5,
+   "why": "σε 1 site · -40% · λήγει αύριο"
   },
   {
    "id": "751a074e176c",
@@ -1244,13 +1244,13 @@
    "drop": 40,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 36.0,
-   "why": "σε 1 site · -40% · λήγει σήμερα"
+   "score": 31.5,
+   "why": "σε 1 site · -40% · λήγει αύριο"
   },
   {
    "id": "4c39edd16714",
@@ -1270,7 +1270,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 47.5,
+   "score": 43.0,
    "why": "σε 1 site · -75%"
   },
   {
@@ -1286,13 +1286,13 @@
    "drop": 56,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 44.0,
-   "why": "σε 1 site · -56% · λήγει σήμερα"
+   "score": 39.5,
+   "why": "σε 1 site · -56% · λήγει αύριο"
   },
   {
    "id": "18dfc3ede767",
@@ -1307,13 +1307,13 @@
    "drop": 50,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 41.0,
-   "why": "σε 1 site · -50% · λήγει σήμερα"
+   "score": 36.5,
+   "why": "σε 1 site · -50% · λήγει αύριο"
   },
   {
    "id": "b7abb0474e2e",
@@ -1333,7 +1333,7 @@
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 38.0,
+   "score": 33.5,
    "why": "σε 1 site · -56%"
   },
   {
@@ -1349,13 +1349,13 @@
    "drop": 60,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 46.0,
-   "why": "σε 1 site · -60% · λήγει σήμερα"
+   "score": 41.5,
+   "why": "σε 1 site · -60% · λήγει αύριο"
   },
   {
    "id": "9e61d30b4f37",
@@ -1370,13 +1370,55 @@
    "drop": 28,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 30.0,
-   "why": "σε 1 site · -28% · λήγει σήμερα"
+   "score": 25.5,
+   "why": "σε 1 site · -28% · λήγει αύριο"
+  },
+  {
+   "id": "9a212bba50a9",
+   "title": "Χριστουγεννιάτικο Κρεμαστό Διακοσμητικό 47εκ. Vetur 9768146",
+   "url": "https://www.alepouditsa.gr/katastimata/spitishop/christougenniatiko-kremasto-diakosmitiko-47ek-vetur-9768146-14153/",
+   "img": "https://cdn.spitishop.gr/data/images/Product/27068/1/el/29500010.jpg?d=20260910060306",
+   "shop": "Spitishop",
+   "category": "Σπίτι & Κήπος",
+   "subcategory": "Έπιπλα & Διακόσμηση",
+   "price": 2.4,
+   "old_price": 16.0,
+   "drop": 85,
+   "votes": 0,
+   "published": "2026-12-15T09:14:56+02:00",
+   "expires": null,
+   "sources": [
+    "Αλεπουδίτσα"
+   ],
+   "source_count": 1,
+   "score": 57.5,
+   "why": "σε 1 site · -85%"
+  },
+  {
+   "id": "2609bf35467a",
+   "title": "Χριστουγεννιάτικο διακοσμητικό Demdaco - Άγιος Βασίλης με πιγκουίνο",
+   "url": "https://www.alepouditsa.gr/katastimata/vivliopoleio-pataki/christougenniatiko-diakosmitiko-demdaco-agios-vasilis-me-pigkouino-12021/",
+   "img": "https://vivliopoleiopataki.gr/media/catalog/product/6/3/6387131255900.jpg",
+   "shop": "Βιβλιοπωλείο Πατάκη",
+   "category": "Σπίτι & Κήπος",
+   "subcategory": "Έπιπλα & Διακόσμηση",
+   "price": 5.99,
+   "old_price": 28.0,
+   "drop": 79,
+   "votes": 0,
+   "published": "2026-12-15T09:14:56+02:00",
+   "expires": null,
+   "sources": [
+    "Αλεπουδίτσα"
+   ],
+   "source_count": 1,
+   "score": 57.0,
+   "why": "σε 1 site · -79%"
   },
   {
    "id": "987b46b41397",
@@ -1391,55 +1433,13 @@
    "drop": 72,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 52.0,
-   "why": "σε 1 site · -72% · λήγει σήμερα"
-  },
-  {
-   "id": "1bc0c4ac1ef5",
-   "title": "ΔΙΑΚΟΣΜΗΤΙΚΗ ΤΑΙΝΙΑ OEM STRIPE THIN MULTI COLOUR 1ΤΜΧ",
-   "url": "https://www.tsibato.gr/dd/26719/diakosmitiki-tainia-oem-stripe-thin-multi-colour-1tmch",
-   "img": "https://www.tsibato.gr/img/fd/fd3858164f3d56c26fb0b996-640.webp",
-   "shop": "Plus4u",
-   "category": "Σπίτι & Κήπος",
-   "subcategory": "Έπιπλα & Διακόσμηση",
-   "price": 0.2,
-   "old_price": 1.0,
-   "drop": 80,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": null,
-   "sources": [
-    "Tsibato"
-   ],
-   "source_count": 1,
-   "score": 50.0,
-   "why": "σε 1 site · -80%"
-  },
-  {
-   "id": "225a0c5a65cf",
-   "title": "Παιδικό φωτιστικό ACC-6359",
-   "url": "https://www.alepouditsa.gr/katastimata/cilek/paidiko-fotistiko-acc-6359-7053/",
-   "img": "https://cilek.gr/6676/paidiko-fwtistiko-acc-6359.jpg",
-   "shop": "Cilek",
-   "category": "Σπίτι & Κήπος",
-   "subcategory": "Έπιπλα & Διακόσμηση",
-   "price": 120.0,
-   "old_price": 280.0,
-   "drop": 57,
-   "votes": 0,
-   "published": "2026-12-14T03:31:07+02:00",
-   "expires": null,
-   "sources": [
-    "Αλεπουδίτσα"
-   ],
-   "source_count": 1,
-   "score": 46.0,
-   "why": "σε 1 site · -57%"
+   "score": 47.5,
+   "why": "σε 1 site · -72% · λήγει αύριο"
   },
   {
    "id": "ec33a90fab2a",
@@ -1463,6 +1463,27 @@
    "why": "σε 1 site · -82%"
   },
   {
+   "id": "1bc0c4ac1ef5",
+   "title": "ΔΙΑΚΟΣΜΗΤΙΚΗ ΤΑΙΝΙΑ OEM STRIPE THIN MULTI COLOUR 1ΤΜΧ",
+   "url": "https://www.tsibato.gr/dd/26719/diakosmitiki-tainia-oem-stripe-thin-multi-colour-1tmch",
+   "img": "https://www.tsibato.gr/img/f3/f303d43d3c9f21d860b88cdf-640.webp",
+   "shop": "Plus4u",
+   "category": "Σπίτι & Κήπος",
+   "subcategory": "Έπιπλα & Διακόσμηση",
+   "price": 0.2,
+   "old_price": 1.0,
+   "drop": 80,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": null,
+   "sources": [
+    "Tsibato"
+   ],
+   "source_count": 1,
+   "score": 45.5,
+   "why": "σε 1 site · -80%"
+  },
+  {
    "id": "c6c8306174e1",
    "title": "Χαλί Διάδρομου 'Padova' σε Διαστάσεις 80Χ150cm C53095 APV080150095",
    "url": "https://www.alepouditsa.gr/katastimata/agiovlasitis-home/chali-diadromou-padova-se-diastaseis-80ch150cm-c53095-apv080150095-12534/",
@@ -1480,7 +1501,7 @@
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 45.0,
+   "score": 40.5,
    "why": "σε 1 site · -70%"
   },
   {
@@ -1501,7 +1522,7 @@
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 45.0,
+   "score": 40.5,
    "why": "σε 1 site · -70%"
   },
   {
@@ -1517,34 +1538,13 @@
    "drop": 55,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 43.5,
-   "why": "σε 1 site · -55% · λήγει σήμερα"
-  },
-  {
-   "id": "283c95f2e590",
-   "title": "Κουρτίνες ουρανού RU-5004",
-   "url": "https://www.alepouditsa.gr/katastimata/cilek/kourtines-ouranou-ru-5004-7051/",
-   "img": "https://cilek.gr/7022/koyrtines-oyranoy-ru-5004.jpg",
-   "shop": "Cilek",
-   "category": "Σπίτι & Κήπος",
-   "subcategory": "Έπιπλα & Διακόσμηση",
-   "price": 57.0,
-   "old_price": 140.0,
-   "drop": 59,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": null,
-   "sources": [
-    "Αλεπουδίτσα"
-   ],
-   "source_count": 1,
-   "score": 39.5,
-   "why": "σε 1 site · -59%"
+   "score": 39.0,
+   "why": "σε 1 site · -55% · λήγει αύριο"
   },
   {
    "id": "28b31182d9f2",
@@ -1559,13 +1559,13 @@
    "drop": 55,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 43.5,
-   "why": "σε 1 site · -55% · λήγει σήμερα"
+   "score": 39.0,
+   "why": "σε 1 site · -55% · λήγει αύριο"
   },
   {
    "id": "35af760842dd",
@@ -1585,7 +1585,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -1606,7 +1606,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -1627,7 +1627,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 31.5,
+   "score": 27.0,
    "why": "σε 1 site · -43%"
   },
   {
@@ -1648,7 +1648,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 24.0,
+   "score": 19.5,
    "why": "σε 1 site · -28%"
   },
   {
@@ -1669,7 +1669,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 23.0,
+   "score": 18.5,
    "why": "σε 1 site · -26%"
   },
   {
@@ -1685,13 +1685,13 @@
    "drop": 50,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 41.0,
-   "why": "σε 1 site · -50% · λήγει σήμερα"
+   "score": 36.5,
+   "why": "σε 1 site · -50% · λήγει αύριο"
   },
   {
    "id": "5f838e7fde60",
@@ -1706,13 +1706,13 @@
    "drop": 35,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 33.5,
-   "why": "σε 1 site · -35% · λήγει σήμερα"
+   "score": 29.0,
+   "why": "σε 1 site · -35% · λήγει αύριο"
   },
   {
    "id": "7ee1ec4d9660",
@@ -1732,7 +1732,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 22.5,
+   "score": 18.0,
    "why": "σε 1 site · -25%"
   },
   {
@@ -1753,7 +1753,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 22.0,
+   "score": 17.5,
    "why": "σε 1 site · -24%"
   },
   {
@@ -1769,13 +1769,13 @@
    "drop": 48,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 40.0,
-   "why": "σε 1 site · -48% · λήγει σήμερα"
+   "score": 35.5,
+   "why": "σε 1 site · -48% · λήγει αύριο"
   },
   {
    "id": "6b41dd921acd",
@@ -1790,13 +1790,13 @@
    "drop": 47,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 39.5,
-   "why": "σε 1 site · -47% · λήγει σήμερα"
+   "score": 35.0,
+   "why": "σε 1 site · -47% · λήγει αύριο"
   },
   {
    "id": "de511208ce39",
@@ -1816,8 +1816,155 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 25.0,
+   "score": 20.5,
    "why": "σε 1 site · -30%"
+  },
+  {
+   "id": "7ca66824b2b0",
+   "title": "Κολάν Freddy Wr.Up Shapping Effect Regular Waist Skinny WRUP1LH6E-W0 Γυναικείο",
+   "url": "https://www.tsibato.gr/dd/31511/kolan-freddy-wr-up-shapping-effect-regular-waist-skinny-wrup1lh6e-w0-gynaikeio",
+   "img": "https://www.tsibato.gr/img/2e/2eaa2aa93e2b29bd6fdad6f1-640.webp",
+   "shop": "Z-mall",
+   "category": "Μόδα & Υπόδηση",
+   "subcategory": "Γυναικεία",
+   "price": 14.9,
+   "old_price": 135.0,
+   "drop": 89,
+   "votes": 0,
+   "published": "2026-12-15T09:14:56+02:00",
+   "expires": null,
+   "sources": [
+    "Tsibato"
+   ],
+   "source_count": 1,
+   "score": 57.5,
+   "why": "σε 1 site · -89%"
+  },
+  {
+   "id": "c7ca407a4ccc",
+   "title": "Γόβες φούξια σατέν δίπατες με μπαρέτα μυτερές ΦΟΥΞΙΑ",
+   "url": "https://www.tsibato.gr/dd/30483/goves-fouxia-saten-dipates-me-mpareta-myteres-fouxia",
+   "img": "https://www.tsibato.gr/img/6d/6de22867e83d34463167ecb5-640.webp",
+   "shop": "Tsoukalas",
+   "category": "Μόδα & Υπόδηση",
+   "subcategory": "Γυναικεία",
+   "price": 9.99,
+   "old_price": 54.99,
+   "drop": 82,
+   "votes": 0,
+   "published": "2026-12-15T09:14:56+02:00",
+   "expires": null,
+   "sources": [
+    "Tsibato"
+   ],
+   "source_count": 1,
+   "score": 57.5,
+   "why": "σε 1 site · -82%"
+  },
+  {
+   "id": "973179a00081",
+   "title": "Γυναικεία Πυτζάμα με Κουμπιά Zebra - Λευκό",
+   "url": "https://www.alepouditsa.gr/katastimata/finetsato/gynaikeia-pytzama-me-koumpia-zebra-lefko-7865/",
+   "img": null,
+   "shop": "Finetsato",
+   "category": "Μόδα & Υπόδηση",
+   "subcategory": "Εσώρουχα",
+   "price": 12.0,
+   "old_price": 43.0,
+   "drop": 72,
+   "votes": 0,
+   "published": "2026-12-15T09:14:56+02:00",
+   "expires": null,
+   "sources": [
+    "Αλεπουδίτσα"
+   ],
+   "source_count": 1,
+   "score": 53.5,
+   "why": "σε 1 site · -72%"
+  },
+  {
+   "id": "f36c4be89b2f",
+   "title": "Παντελόνι Ψηλόμεσο Με Πιέτες DEJAVU",
+   "url": "https://www.alepouditsa.gr/katastimata/e-kellys/panteloni-psilomeso-me-pietes-dejavu-7221/",
+   "img": null,
+   "shop": "e-kellys",
+   "category": "Μόδα & Υπόδηση",
+   "subcategory": "Γυναικεία",
+   "price": 19.9,
+   "old_price": 64.9,
+   "drop": 69,
+   "votes": 0,
+   "published": "2026-12-15T09:14:56+02:00",
+   "expires": null,
+   "sources": [
+    "Αλεπουδίτσα"
+   ],
+   "source_count": 1,
+   "score": 52.0,
+   "why": "σε 1 site · -69%"
+  },
+  {
+   "id": "600b1e282d82",
+   "title": "Κοντομάνικη Μπλούζα Για Κορίτσια Bidi Badu Mandisa Lifestyle",
+   "url": "https://www.alepouditsa.gr/katastimata/e-tennis/kontomaniki-mplouza-gia-koritsia-bidi-badu-mandisa-lifestyle-8687/",
+   "img": null,
+   "shop": "e-tennis",
+   "category": "Μόδα & Υπόδηση",
+   "subcategory": "Γυναικεία",
+   "price": 9.9,
+   "old_price": 28.0,
+   "drop": 65,
+   "votes": 0,
+   "published": "2026-12-15T09:14:56+02:00",
+   "expires": null,
+   "sources": [
+    "Αλεπουδίτσα"
+   ],
+   "source_count": 1,
+   "score": 50.0,
+   "why": "σε 1 site · -65%"
+  },
+  {
+   "id": "76782814822c",
+   "title": "Τσάντα Guess HWGG9626210 Ροζ",
+   "url": "https://www.alepouditsa.gr/katastimata/epapoutsia-gr/tsanta-guess-hwgg9626210-roz-10948/",
+   "img": "https://img.eobuwie.cloud/eob_product_1800w_1800h(a/0/e/3/a0e3fa5707a471c685617a5cf6370043b82b8cfe_21_0190231929840_KT.jpg,jpg)/tsanta-guess-hwgg9626210-roz-0190231929840.jpg",
+   "shop": "epapoutsia.gr",
+   "category": "Μόδα & Υπόδηση",
+   "subcategory": "Τσάντες & Αξεσουάρ",
+   "price": 59.99,
+   "old_price": 170.0,
+   "drop": 65,
+   "votes": 0,
+   "published": "2026-12-15T09:14:56+02:00",
+   "expires": null,
+   "sources": [
+    "Αλεπουδίτσα"
+   ],
+   "source_count": 1,
+   "score": 50.0,
+   "why": "σε 1 site · -65%"
+  },
+  {
+   "id": "ffaa7480f769",
+   "title": "Κολιέ αλυσίδα με διάφορες χάνδρες μέντα - Μέντα",
+   "url": "https://www.tsibato.gr/dd/26057/kolie-alysida-me-diafores-chandres-menta-menta",
+   "img": "https://www.tsibato.gr/img/9d/9df1e7fa2ec3f8fbc3dc00b7-640.webp",
+   "shop": "Parabita",
+   "category": "Μόδα & Υπόδηση",
+   "subcategory": "Κοσμήματα & Ρολόγια",
+   "price": 7.0,
+   "old_price": 19.9,
+   "drop": 65,
+   "votes": 0,
+   "published": "2026-12-15T09:14:56+02:00",
+   "expires": null,
+   "sources": [
+    "Tsibato"
+   ],
+   "source_count": 1,
+   "score": 50.0,
+   "why": "σε 1 site · -65%"
   },
   {
    "id": "3eca42108b89",
@@ -1837,113 +1984,8 @@
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 55.0,
+   "score": 47.6,
    "why": "σε 1 site · -75%"
-  },
-  {
-   "id": "ca64013ca5fd",
-   "title": "Μονόχρωμο μίνι φόρεμα με χιαστί τιράντες - BLACK",
-   "url": "https://www.alepouditsa.gr/katastimata/funky-buddha/monochromo-mini-forema-me-chiasti-tirantes-black-6634/",
-   "img": "https://cdn.shopify.com/s/files/1/0924/4957/1158/files/FBL007-146-13_BLACK_1.jpg?v=1784149984",
-   "shop": "Funky Buddha",
-   "category": "Μόδα & Υπόδηση",
-   "subcategory": "Γυναικεία",
-   "price": 10.0,
-   "old_price": 39.95,
-   "drop": 75,
-   "votes": 0,
-   "published": "2026-12-14T03:31:07+02:00",
-   "expires": null,
-   "sources": [
-    "Αλεπουδίτσα"
-   ],
-   "source_count": 1,
-   "score": 55.0,
-   "why": "σε 1 site · -75%"
-  },
-  {
-   "id": "aed078f0d686",
-   "title": "Πλεκτή ανάγλυφη παντελόνα - Μπλε",
-   "url": "https://www.alepouditsa.gr/katastimata/parabita/plekti-anaglyfi-pantelona-mple-9015/",
-   "img": "https://cdn.shopify.com/s/files/1/0974/6736/7767/files/012510206319_003-0.jpg?v=1779175759",
-   "shop": "Parabita",
-   "category": "Μόδα & Υπόδηση",
-   "subcategory": "Γυναικεία",
-   "price": 17.9,
-   "old_price": 59.9,
-   "drop": 70,
-   "votes": 0,
-   "published": "2026-12-14T03:31:07+02:00",
-   "expires": null,
-   "sources": [
-    "Αλεπουδίτσα"
-   ],
-   "source_count": 1,
-   "score": 52.5,
-   "why": "σε 1 site · -70%"
-  },
-  {
-   "id": "87d57df87b69",
-   "title": "Παπούτσια Loafers Sabbath 3949",
-   "url": "https://www.alepouditsa.gr/katastimata/mat-fashion/papoutsia-loafers-sabbath-3949-12986/",
-   "img": "https://shop.matfashion.com/pub/media/catalog/product/o/x/oxford-shoes-sabbath-3949_3_1697024659.jpg",
-   "shop": "Mat Fashion",
-   "category": "Μόδα & Υπόδηση",
-   "subcategory": "Παπούτσια",
-   "price": 48.0,
-   "old_price": 160.0,
-   "drop": 70,
-   "votes": 0,
-   "published": "2026-12-14T03:31:07+02:00",
-   "expires": null,
-   "sources": [
-    "Αλεπουδίτσα"
-   ],
-   "source_count": 1,
-   "score": 52.5,
-   "why": "σε 1 site · -70%"
-  },
-  {
-   "id": "58cf0a7ec5aa",
-   "title": "Τρίγωνο σουτιέν χωρίς μπανέλες από μικροΐνες",
-   "url": "https://www.alepouditsa.gr/katastimata/la-redoute/trigono-soutien-choris-mpaneles-apo-mikroines-6732/",
-   "img": "https://www.laredoute.gr/Images/Products/350184030_6646_1.jpg",
-   "shop": "La Redoute",
-   "category": "Μόδα & Υπόδηση",
-   "subcategory": "Εσώρουχα",
-   "price": 7.8,
-   "old_price": 25.99,
-   "drop": 70,
-   "votes": 0,
-   "published": "2026-12-14T03:31:07+02:00",
-   "expires": null,
-   "sources": [
-    "Αλεπουδίτσα"
-   ],
-   "source_count": 1,
-   "score": 52.5,
-   "why": "σε 1 site · -70%"
-  },
-  {
-   "id": "d48e02cce013",
-   "title": "Γυναικεία μπλούζα τένις Bidi Badu Bounce & Shake",
-   "url": "https://www.alepouditsa.gr/katastimata/e-tennis/gynaikeia-mplouza-tenis-bidi-badu-bounce-shake-7227/",
-   "img": "https://www.e-tennis.gr/media/catalog/product/9/9/9969f540-318b-462f-9c71-0254f521e7ad.jpeg",
-   "shop": "e-tennis",
-   "category": "Μόδα & Υπόδηση",
-   "subcategory": "Γυναικεία",
-   "price": 9.9,
-   "old_price": 30.0,
-   "drop": 67,
-   "votes": 0,
-   "published": "2026-12-14T03:31:07+02:00",
-   "expires": null,
-   "sources": [
-    "Αλεπουδίτσα"
-   ],
-   "source_count": 1,
-   "score": 51.0,
-   "why": "σε 1 site · -67%"
   },
   {
    "id": "ca31689a3329",
@@ -1963,7 +2005,7 @@
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 50.0,
+   "score": 45.5,
    "why": "σε 1 site · -90%"
   },
   {
@@ -1984,29 +2026,8 @@
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 50.0,
+   "score": 45.5,
    "why": "σε 1 site · -89%"
-  },
-  {
-   "id": "0b8112e9cffd",
-   "title": "Γόβες σατέν μπλε με φιάπα και λουράκι στον αστράγαλο ΜΠΛΕ",
-   "url": "https://www.tsibato.gr/dd/30499/goves-saten-mple-me-fiapa-kai-louraki-ston-astragalo-mple",
-   "img": "https://www.tsibato.gr/img/3c/3ce76fa4fa11eb2a69443a89-640.webp",
-   "shop": "Tsoukalas",
-   "category": "Μόδα & Υπόδηση",
-   "subcategory": "Γυναικεία",
-   "price": 9.99,
-   "old_price": 59.99,
-   "drop": 83,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": null,
-   "sources": [
-    "Tsibato"
-   ],
-   "source_count": 1,
-   "score": 50.0,
-   "why": "σε 1 site · -83%"
   },
   {
    "id": "04d26aa7010b",
@@ -2026,7 +2047,7 @@
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 50.0,
+   "score": 45.5,
    "why": "σε 1 site · -80%"
   },
   {
@@ -2047,29 +2068,8 @@
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 46.5,
+   "score": 42.0,
    "why": "σε 1 site · -73%"
-  },
-  {
-   "id": "97d0ffb0efad",
-   "title": "Διπλό κολιέ με μεταλλικό κρικάκι - Χρυσό",
-   "url": "https://www.tsibato.gr/dd/26030/diplo-kolie-me-metalliko-krikaki-chryso",
-   "img": "https://www.tsibato.gr/img/d2/d25c291bf06b7efb9a724615-640.webp",
-   "shop": "Parabita",
-   "category": "Μόδα & Υπόδηση",
-   "subcategory": "Κοσμήματα & Ρολόγια",
-   "price": 7.0,
-   "old_price": 24.9,
-   "drop": 72,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": null,
-   "sources": [
-    "Tsibato"
-   ],
-   "source_count": 1,
-   "score": 46.0,
-   "why": "σε 1 site · -72%"
   },
   {
    "id": "d6512991f57a",
@@ -2089,7 +2089,7 @@
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 45.5,
+   "score": 41.0,
    "why": "σε 1 site · -71%"
   },
   {
@@ -2110,7 +2110,7 @@
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 44.5,
+   "score": 40.0,
    "why": "σε 1 site · -69%"
   },
   {
@@ -2131,28 +2131,28 @@
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 44.0,
+   "score": 39.5,
    "why": "σε 1 site · -68%"
   },
   {
-   "id": "8ab98daed0c7",
-   "title": "ITALIAINDEPENDENT ΓΥΑΛΙΑ ΗΛΙΟΥ ITALIAINDEPENDENT 0252C 120 GLS 4422 0252C Χρυσό",
-   "url": "https://www.alepouditsa.gr/katastimata/markakis/italiaindependent-gyalia-iliou-italiaindependent-0252c-120-gls-4422-0252c-chryso-7357/",
-   "img": "https://cdn.markakis.gr/markakis/products/1.-γυαλια-ηλιου/219482_1.jpg",
-   "shop": "Markakis",
+   "id": "97d0ffb0efad",
+   "title": "Διπλό κολιέ με μεταλλικό κρικάκι - Χρυσό",
+   "url": "https://www.tsibato.gr/dd/26030/diplo-kolie-me-metalliko-krikaki-chryso",
+   "img": "https://www.tsibato.gr/img/d2/d25c291bf06b7efb9a724615-640.webp",
+   "shop": "Parabita",
    "category": "Μόδα & Υπόδηση",
    "subcategory": "Κοσμήματα & Ρολόγια",
-   "price": 86.0,
-   "old_price": 215.0,
+   "price": 9.9,
+   "old_price": 24.9,
    "drop": 60,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
    "expires": null,
    "sources": [
-    "Αλεπουδίτσα"
+    "Tsibato"
    ],
    "source_count": 1,
-   "score": 40.0,
+   "score": 35.5,
    "why": "σε 1 site · -60%"
   },
   {
@@ -2173,7 +2173,7 @@
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 50.0,
+   "score": 45.5,
    "why": "σε 1 site · -87%"
   },
   {
@@ -2194,7 +2194,7 @@
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 50.0,
+   "score": 45.5,
    "why": "σε 1 site · -87%"
   },
   {
@@ -2210,13 +2210,13 @@
    "drop": 45,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 38.5,
-   "why": "σε 1 site · -45% · λήγει σήμερα"
+   "score": 34.0,
+   "why": "σε 1 site · -45% · λήγει αύριο"
   },
   {
    "id": "b9a094cf23e5",
@@ -2231,181 +2231,34 @@
    "drop": 41,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 36.5,
-   "why": "σε 1 site · -41% · λήγει σήμερα"
+   "score": 32.0,
+   "why": "σε 1 site · -41% · λήγει αύριο"
   },
   {
-   "id": "6adc2037d498",
-   "title": "INSTICTS Ανδρικό Πράσινο Round Neck T-Shirt",
-   "url": "https://www.alepouditsa.gr/katastimata/hionidis/insticts-andriko-prasino-round-neck-t-shirt-7272/",
-   "img": "https://assets.hionidis.com/media/catalog/product/2/9/29890_2_.jpg",
-   "shop": "Hionidis",
-   "category": "Μόδα & Υπόδηση",
-   "subcategory": "Ανδρικά",
-   "price": 43.2,
-   "old_price": 144.0,
-   "drop": 70,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": null,
-   "sources": [
-    "Αλεπουδίτσα"
-   ],
-   "source_count": 1,
-   "score": 45.0,
-   "why": "σε 1 site · -70%"
-  },
-  {
-   "id": "e462d3fd9abd",
-   "title": "Ανδρικό T-Shirt Bidi Badu Kione Lifestyle",
-   "url": "https://www.alepouditsa.gr/katastimata/e-tennis/andriko-t-shirt-bidi-badu-kione-lifestyle-7226/",
-   "img": "https://www.e-tennis.gr/media/catalog/product/b/8/b806b14c-fc69-4424-b7e6-d5690ea8ecde.jpeg",
-   "shop": "e-tennis",
-   "category": "Μόδα & Υπόδηση",
-   "subcategory": "Ανδρικά",
-   "price": 9.9,
-   "old_price": 30.0,
-   "drop": 67,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": null,
-   "sources": [
-    "Αλεπουδίτσα"
-   ],
-   "source_count": 1,
-   "score": 43.5,
-   "why": "σε 1 site · -67%"
-  },
-  {
-   "id": "7e3c87fabeb1",
-   "title": "Topspin Classic 10 Ανδρικό πόλο 1",
-   "url": "https://www.alepouditsa.gr/katastimata/e-tennis/topspin-classic-10-andriko-polo-1-7229/",
-   "img": "https://www.e-tennis.gr/media/catalog/product/6/3/6315d287-63ab-4746-920b-75eefb6ca897.jpeg",
-   "shop": "e-tennis",
-   "category": "Μόδα & Υπόδηση",
-   "subcategory": "Ανδρικά",
-   "price": 9.9,
-   "old_price": 30.0,
-   "drop": 67,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": null,
-   "sources": [
-    "Αλεπουδίτσα"
-   ],
-   "source_count": 1,
-   "score": 43.5,
-   "why": "σε 1 site · -67%"
-  },
-  {
-   "id": "42c7a4038710",
-   "title": "Πουκάμισο με δέσιμο στο λαιμό WU1376.3251+2",
-   "url": "https://www.alepouditsa.gr/katastimata/celestino/poukamiso-me-desimo-sto-laimo-wu1376-3251-2-13971/",
-   "img": null,
-   "shop": "Celestino",
-   "category": "Μόδα & Υπόδηση",
-   "subcategory": "Ανδρικά",
-   "price": 19.99,
-   "old_price": 34.99,
-   "drop": 43,
-   "votes": 0,
-   "published": "2026-12-14T03:31:07+02:00",
-   "expires": null,
-   "sources": [
-    "Αλεπουδίτσα"
-   ],
-   "source_count": 1,
-   "score": 39.0,
-   "why": "σε 1 site · -43%"
-  },
-  {
-   "id": "3fb810d9c9fb",
-   "title": "Μπουφάν με αποσπώμενο εσωτερικό γιλέκο WU1050.6002+2",
-   "url": "https://www.alepouditsa.gr/katastimata/celestino/mpoufan-me-apospomeno-esoteriko-gileko-wu1050-6002-2-13972/",
-   "img": null,
-   "shop": "Celestino",
-   "category": "Μόδα & Υπόδηση",
-   "subcategory": "Ανδρικά",
-   "price": 39.99,
-   "old_price": 69.99,
-   "drop": 43,
-   "votes": 0,
-   "published": "2026-12-14T03:31:07+02:00",
-   "expires": null,
-   "sources": [
-    "Αλεπουδίτσα"
-   ],
-   "source_count": 1,
-   "score": 39.0,
-   "why": "σε 1 site · -43%"
-  },
-  {
-   "id": "e1c7f205bb65",
-   "title": "10€ από 20€ για ανδρικό ή παιδικό κούρεμα με λούσιμο στο υπέροχο κέντρο ομορφιάς \"Hair & Nails\" στο Χαλάνδρι",
-   "url": "https://www.happydeals.gr/deals.php?id=7097",
-   "img": "https://www.happydeals.gr/image_deals/thumb/deals/2019/1015/15711400932693.jpg",
-   "shop": "",
-   "category": "Μόδα & Υπόδηση",
-   "subcategory": "Ανδρικά",
-   "price": 10.0,
-   "old_price": 20.0,
-   "drop": 50,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": "08/01/2027",
-   "sources": [
-    "Happydeals"
-   ],
-   "source_count": 1,
-   "score": 35.0,
-   "why": "σε 1 site · -50%"
-  },
-  {
-   "id": "7bf4b559220c",
-   "title": "8€ για Ανδρικό-Παιδικό Κούρεμα, Styling & Λούσιμο Μαλλιών, στον σύγχρονο χώρο Ομορφιάς «Beauty Club» στην Καλλιθέα.",
-   "url": "https://www.tsibato.gr/dd/755/8-gia-andriko-paidiko-kourema-styling-lousimo-mallion-ston-sygchrono-choro-omorf",
-   "img": "https://www.tsibato.gr/img/9c/9c20fa85ffdd125b260101d9-640.webp",
-   "shop": "Donedeals",
-   "category": "Μόδα & Υπόδηση",
-   "subcategory": "Ανδρικά",
-   "price": 8.0,
-   "old_price": 12.0,
-   "drop": 33,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
-   "sources": [
-    "Tsibato"
-   ],
-   "source_count": 1,
-   "score": 32.5,
-   "why": "σε 1 site · -33% · λήγει σήμερα"
-  },
-  {
-   "id": "c6a95f3d980f",
-   "title": "Ζώνη Webbing Evergreen Belt 95cm",
-   "url": "https://www.alepouditsa.gr/katastimata/mat-fashion/zoni-webbing-evergreen-belt-95cm-6830/",
-   "img": null,
-   "shop": "Mat Fashion",
+   "id": "814f7b1a41b1",
+   "title": "Τσάντα Patrizia Pepe 8B0074/E043-K103 Μαύρο",
+   "url": "https://www.alepouditsa.gr/katastimata/epapoutsia-gr/tsanta-patrizia-pepe-8b0074-e043-k103-mavro-10952/",
+   "img": "https://img.eobuwie.cloud/eob_product_1800w_1800h(b/e/4/3/be4342aca9537a5f09994733aa19ca72e995a6ac_15_8051523781350.jpg,jpg)/tsanta-patrizia-pepe-8b0074-e043-k103-mauro-8051523781350.jpg",
+   "shop": "epapoutsia.gr",
    "category": "Μόδα & Υπόδηση",
    "subcategory": "Τσάντες & Αξεσουάρ",
-   "price": 5.99,
-   "old_price": 29.95,
-   "drop": 80,
+   "price": 263.99,
+   "old_price": 740.0,
+   "drop": 64,
    "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
+   "published": "2026-12-15T09:14:56+02:00",
    "expires": null,
    "sources": [
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 50.0,
-   "why": "σε 1 site · -80%"
+   "score": 49.5,
+   "why": "σε 1 site · -64%"
   },
   {
    "id": "a27679ea02a9",
@@ -2420,6 +2273,27 @@
    "drop": 80,
    "votes": 0,
    "published": "2026-12-10T12:45:07+02:00",
+   "expires": null,
+   "sources": [
+    "Αλεπουδίτσα"
+   ],
+   "source_count": 1,
+   "score": 45.5,
+   "why": "σε 1 site · -80%"
+  },
+  {
+   "id": "c6a95f3d980f",
+   "title": "Ζώνη Webbing Evergreen Belt 95cm",
+   "url": "https://www.alepouditsa.gr/katastimata/mat-fashion/zoni-webbing-evergreen-belt-95cm-6830/",
+   "img": null,
+   "shop": "Mat Fashion",
+   "category": "Μόδα & Υπόδηση",
+   "subcategory": "Τσάντες & Αξεσουάρ",
+   "price": 5.99,
+   "old_price": 29.95,
+   "drop": 80,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
    "expires": null,
    "sources": [
     "Αλεπουδίτσα"
@@ -2446,7 +2320,7 @@
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 39.0,
+   "score": 31.6,
    "why": "σε 1 site · -43%"
   },
   {
@@ -2462,13 +2336,139 @@
    "drop": 23,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 27.5,
-   "why": "σε 1 site · -23% · λήγει σήμερα"
+   "score": 23.0,
+   "why": "σε 1 site · -23% · λήγει αύριο"
+  },
+  {
+   "id": "6adc2037d498",
+   "title": "INSTICTS Ανδρικό Πράσινο Round Neck T-Shirt",
+   "url": "https://www.alepouditsa.gr/katastimata/hionidis/insticts-andriko-prasino-round-neck-t-shirt-7272/",
+   "img": "https://assets.hionidis.com/media/catalog/product/2/9/29890_2_.jpg",
+   "shop": "Hionidis",
+   "category": "Μόδα & Υπόδηση",
+   "subcategory": "Ανδρικά",
+   "price": 43.2,
+   "old_price": 144.0,
+   "drop": 70,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": null,
+   "sources": [
+    "Αλεπουδίτσα"
+   ],
+   "source_count": 1,
+   "score": 40.5,
+   "why": "σε 1 site · -70%"
+  },
+  {
+   "id": "7e3c87fabeb1",
+   "title": "Topspin Classic 10 Ανδρικό πόλο 1",
+   "url": "https://www.alepouditsa.gr/katastimata/e-tennis/topspin-classic-10-andriko-polo-1-7229/",
+   "img": "https://www.e-tennis.gr/media/catalog/product/6/3/6315d287-63ab-4746-920b-75eefb6ca897.jpeg",
+   "shop": "e-tennis",
+   "category": "Μόδα & Υπόδηση",
+   "subcategory": "Ανδρικά",
+   "price": 9.9,
+   "old_price": 30.0,
+   "drop": 67,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": null,
+   "sources": [
+    "Αλεπουδίτσα"
+   ],
+   "source_count": 1,
+   "score": 39.0,
+   "why": "σε 1 site · -67%"
+  },
+  {
+   "id": "42c7a4038710",
+   "title": "Πουκάμισο με δέσιμο στο λαιμό WU1376.3251+2",
+   "url": "https://www.alepouditsa.gr/katastimata/celestino/poukamiso-me-desimo-sto-laimo-wu1376-3251-2-13971/",
+   "img": null,
+   "shop": "Celestino",
+   "category": "Μόδα & Υπόδηση",
+   "subcategory": "Ανδρικά",
+   "price": 19.99,
+   "old_price": 34.99,
+   "drop": 43,
+   "votes": 0,
+   "published": "2026-12-14T03:31:07+02:00",
+   "expires": null,
+   "sources": [
+    "Αλεπουδίτσα"
+   ],
+   "source_count": 1,
+   "score": 31.6,
+   "why": "σε 1 site · -43%"
+  },
+  {
+   "id": "3fb810d9c9fb",
+   "title": "Μπουφάν με αποσπώμενο εσωτερικό γιλέκο WU1050.6002+2",
+   "url": "https://www.alepouditsa.gr/katastimata/celestino/mpoufan-me-apospomeno-esoteriko-gileko-wu1050-6002-2-13972/",
+   "img": null,
+   "shop": "Celestino",
+   "category": "Μόδα & Υπόδηση",
+   "subcategory": "Ανδρικά",
+   "price": 39.99,
+   "old_price": 69.99,
+   "drop": 43,
+   "votes": 0,
+   "published": "2026-12-14T03:31:07+02:00",
+   "expires": null,
+   "sources": [
+    "Αλεπουδίτσα"
+   ],
+   "source_count": 1,
+   "score": 31.6,
+   "why": "σε 1 site · -43%"
+  },
+  {
+   "id": "e1c7f205bb65",
+   "title": "10€ από 20€ για ανδρικό ή παιδικό κούρεμα με λούσιμο στο υπέροχο κέντρο ομορφιάς \"Hair & Nails\" στο Χαλάνδρι",
+   "url": "https://www.happydeals.gr/deals.php?id=7097",
+   "img": "https://www.happydeals.gr/image_deals/thumb/deals/2019/1015/15711400932693.jpg",
+   "shop": "",
+   "category": "Μόδα & Υπόδηση",
+   "subcategory": "Ανδρικά",
+   "price": 10.0,
+   "old_price": 20.0,
+   "drop": 50,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": "08/01/2027",
+   "sources": [
+    "Happydeals"
+   ],
+   "source_count": 1,
+   "score": 30.5,
+   "why": "σε 1 site · -50%"
+  },
+  {
+   "id": "7bf4b559220c",
+   "title": "8€ για Ανδρικό-Παιδικό Κούρεμα, Styling & Λούσιμο Μαλλιών, στον σύγχρονο χώρο Ομορφιάς «Beauty Club» στην Καλλιθέα.",
+   "url": "https://www.tsibato.gr/dd/755/8-gia-andriko-paidiko-kourema-styling-lousimo-mallion-ston-sygchrono-choro-omorf",
+   "img": "https://www.tsibato.gr/img/9c/9c20fa85ffdd125b260101d9-640.webp",
+   "shop": "Donedeals",
+   "category": "Μόδα & Υπόδηση",
+   "subcategory": "Ανδρικά",
+   "price": 8.0,
+   "old_price": 12.0,
+   "drop": 33,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": "16/12/2026",
+   "sources": [
+    "Tsibato"
+   ],
+   "source_count": 1,
+   "score": 28.0,
+   "why": "σε 1 site · -33% · λήγει αύριο"
   },
   {
    "id": "beca513c801a",
@@ -2488,7 +2488,7 @@
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 47.5,
+   "score": 43.0,
    "why": "σε 1 site · -75%"
   },
   {
@@ -2509,7 +2509,7 @@
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 30.0,
+   "score": 25.5,
    "why": "σε 1 site · -40%"
   },
   {
@@ -2525,14 +2525,14 @@
    "drop": 79,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato",
     "Happydeals"
    ],
    "source_count": 2,
-   "score": 61.0,
-   "why": "σε 2 site · -79% · λήγει σήμερα"
+   "score": 56.5,
+   "why": "σε 2 site · -79% · λήγει αύριο"
   },
   {
    "id": "87a63530d232",
@@ -2547,55 +2547,13 @@
    "drop": 74,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 53.0,
-   "why": "σε 1 site · -74% · λήγει σήμερα"
-  },
-  {
-   "id": "d2f5c3ce392f",
-   "title": "Κρέμα σώματος grapefruit lime & mint 30",
-   "url": "https://www.tsibato.gr/dd/28558/krema-somatos-grapefruit-lime-mint-30",
-   "img": "https://www.tsibato.gr/img/c1/c1799ae404fae30c08dd85bf-640.webp",
-   "shop": "So&Jo's",
-   "category": "Καλλυντικά & Περιποίηση",
-   "subcategory": "Σώμα",
-   "price": 4.0,
-   "old_price": 11.9,
-   "drop": 66,
-   "votes": 0,
-   "published": "2026-12-14T03:31:07+02:00",
-   "expires": null,
-   "sources": [
-    "Tsibato"
-   ],
-   "source_count": 1,
-   "score": 50.5,
-   "why": "σε 1 site · -66%"
-  },
-  {
-   "id": "a56671ebdf2a",
-   "title": "IPL Laser για Οριστική και Μόνιμη Αποτρίχωση",
-   "url": "https://www.alepouditsa.gr/katastimata/dealway/ipl-laser-gia-oristiki-kai-monimi-apotrichosi-7719/",
-   "img": "https://www.dealway.gr/images/detailed/1/ipl-laser_23d8-ag.jpg",
-   "shop": "Dealway",
-   "category": "Καλλυντικά & Περιποίηση",
-   "subcategory": "Σώμα",
-   "price": 18.0,
-   "old_price": 140.0,
-   "drop": 87,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": null,
-   "sources": [
-    "Αλεπουδίτσα"
-   ],
-   "source_count": 1,
-   "score": 50.0,
-   "why": "σε 1 site · -87%"
+   "score": 48.5,
+   "why": "σε 1 site · -74% · λήγει αύριο"
   },
   {
    "id": "bdc3587524d8",
@@ -2615,8 +2573,29 @@
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 50.0,
+   "score": 45.5,
    "why": "σε 1 site · -87%"
+  },
+  {
+   "id": "d2f5c3ce392f",
+   "title": "Κρέμα σώματος grapefruit lime & mint 30",
+   "url": "https://www.tsibato.gr/dd/28558/krema-somatos-grapefruit-lime-mint-30",
+   "img": "https://www.tsibato.gr/img/c1/c1799ae404fae30c08dd85bf-640.webp",
+   "shop": "So&Jo's",
+   "category": "Καλλυντικά & Περιποίηση",
+   "subcategory": "Σώμα",
+   "price": 4.0,
+   "old_price": 11.9,
+   "drop": 66,
+   "votes": 0,
+   "published": "2026-12-14T03:31:07+02:00",
+   "expires": null,
+   "sources": [
+    "Tsibato"
+   ],
+   "source_count": 1,
+   "score": 43.1,
+   "why": "σε 1 site · -66%"
   },
   {
    "id": "617246aa4331",
@@ -2636,7 +2615,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 45.5,
+   "score": 41.0,
    "why": "σε 1 site · -71%"
   },
   {
@@ -2657,8 +2636,29 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 45.0,
+   "score": 40.5,
    "why": "σε 1 site · -70%"
+  },
+  {
+   "id": "ecb4673ad739",
+   "title": "Goldwell Kerasilk Revitalize Detoxifying Serum (100ml)",
+   "url": "https://www.tsibato.gr/dd/32083/goldwell-kerasilk-revitalize-detoxifying-serum-100ml",
+   "img": "https://www.tsibato.gr/img/db/db0e9cb507530c71fc71e33a-640.webp",
+   "shop": "Zizel",
+   "category": "Καλλυντικά & Περιποίηση",
+   "subcategory": "Πρόσωπο",
+   "price": 15.5,
+   "old_price": 46.5,
+   "drop": 67,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": null,
+   "sources": [
+    "Tsibato"
+   ],
+   "source_count": 1,
+   "score": 39.0,
+   "why": "σε 1 site · -67%"
   },
   {
    "id": "70d90bc0a3c1",
@@ -2678,7 +2678,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 43.5,
+   "score": 39.0,
    "why": "σε 1 site · -67%"
   },
   {
@@ -2699,8 +2699,29 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 43.5,
+   "score": 39.0,
    "why": "σε 1 site · -67%"
+  },
+  {
+   "id": "646783bb18d0",
+   "title": "Ιατρική Laser Γυναικεία Αποτρίχωση, με το υπερσύγχρονο Elysion Pro Αλεξανδρίτης 755nm & επιλογή Περιοχών σε Σώμα και Πρόσωπο, στην Καλλιθέα!",
+   "url": "https://www.goldmall.gr/laser-gynaikeia-apotrixosi-dermatologiko-iatriko-kentro-kallithea-86185",
+   "img": "https://www.goldmall.gr/portal-img/deal-tile/44/kentro-kallithea-10.jpg",
+   "shop": "Δερματολογικό Ιατρικό Κέντρο",
+   "category": "Καλλυντικά & Περιποίηση",
+   "subcategory": "Σώμα",
+   "price": 19.9,
+   "old_price": 50.0,
+   "drop": 60,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": null,
+   "sources": [
+    "Goldmall"
+   ],
+   "source_count": 1,
+   "score": 35.5,
+   "why": "σε 1 site · -60%"
   },
   {
    "id": "98b6024991d7",
@@ -2715,13 +2736,13 @@
    "drop": 59,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 45.5,
-   "why": "σε 1 site · -59% · λήγει σήμερα"
+   "score": 41.0,
+   "why": "σε 1 site · -59% · λήγει αύριο"
   },
   {
    "id": "14d2d7a4315f",
@@ -2736,13 +2757,13 @@
    "drop": 54,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 43.0,
-   "why": "σε 1 site · -54% · λήγει σήμερα"
+   "score": 38.5,
+   "why": "σε 1 site · -54% · λήγει αύριο"
   },
   {
    "id": "3b11809dd510",
@@ -2762,7 +2783,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 31.5,
+   "score": 27.0,
    "why": "σε 1 site · -43%"
   },
   {
@@ -2783,7 +2804,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 30.0,
+   "score": 25.5,
    "why": "σε 1 site · -40%"
   },
   {
@@ -2804,7 +2825,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 28.0,
+   "score": 23.5,
    "why": "σε 1 site · -36%"
   },
   {
@@ -2825,7 +2846,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 23.5,
+   "score": 19.0,
    "why": "σε 1 site · -27%"
   },
   {
@@ -2841,13 +2862,13 @@
    "drop": 63,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 47.5,
-   "why": "σε 1 site · -63% · λήγει σήμερα"
+   "score": 43.0,
+   "why": "σε 1 site · -63% · λήγει αύριο"
   },
   {
    "id": "f74f6fd7a4eb",
@@ -2862,13 +2883,13 @@
    "drop": 41,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 36.5,
-   "why": "σε 1 site · -41% · λήγει σήμερα"
+   "score": 32.0,
+   "why": "σε 1 site · -41% · λήγει αύριο"
   },
   {
    "id": "07d81e08297b",
@@ -2888,7 +2909,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 30.5,
+   "score": 26.0,
    "why": "σε 1 site · -41%"
   },
   {
@@ -2909,29 +2930,8 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 27.0,
+   "score": 22.5,
    "why": "σε 1 site · -34%"
-  },
-  {
-   "id": "ecb4673ad739",
-   "title": "Goldwell Kerasilk Revitalize Detoxifying Serum (100ml)",
-   "url": "https://www.tsibato.gr/dd/32083/goldwell-kerasilk-revitalize-detoxifying-serum-100ml",
-   "img": "https://www.tsibato.gr/img/db/db0e9cb507530c71fc71e33a-640.webp",
-   "shop": "Zizel",
-   "category": "Καλλυντικά & Περιποίηση",
-   "subcategory": "Πρόσωπο",
-   "price": 15.5,
-   "old_price": 46.5,
-   "drop": 67,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": null,
-   "sources": [
-    "Tsibato"
-   ],
-   "source_count": 1,
-   "score": 43.5,
-   "why": "σε 1 site · -67%"
   },
   {
    "id": "227819279de2",
@@ -2951,8 +2951,29 @@
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 40.0,
+   "score": 35.5,
    "why": "σε 1 site · -60%"
+  },
+  {
+   "id": "b8c325ce8629",
+   "title": "PDRN with Collagen Serum 30ml",
+   "url": "https://www.alepouditsa.gr/katastimata/cherrybox/pdrn-with-collagen-serum-30ml-13581/",
+   "img": "https://cherrybox.gr/media/catalog/product/u/c/uc-lb00388.jpg",
+   "shop": "Cherrybox",
+   "category": "Καλλυντικά & Περιποίηση",
+   "subcategory": "Πρόσωπο",
+   "price": 8.97,
+   "old_price": 14.95,
+   "drop": 40,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": null,
+   "sources": [
+    "Αλεπουδίτσα"
+   ],
+   "source_count": 1,
+   "score": 25.5,
+   "why": "σε 1 site · -40%"
   },
   {
    "id": "fe9235450f0b",
@@ -2972,7 +2993,7 @@
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 40.5,
+   "score": 36.0,
    "why": "σε 1 site · -61%"
   },
   {
@@ -2993,7 +3014,7 @@
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 40.5,
+   "score": 36.0,
    "why": "σε 1 site · -61%"
   },
   {
@@ -3009,13 +3030,13 @@
    "drop": 40,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 36.0,
-   "why": "σε 1 site · -40% · λήγει σήμερα"
+   "score": 31.5,
+   "why": "σε 1 site · -40% · λήγει αύριο"
   },
   {
    "id": "2a142d47f3ba",
@@ -3030,13 +3051,13 @@
    "drop": 42,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 37.0,
-   "why": "σε 1 site · -42% · λήγει σήμερα"
+   "score": 32.5,
+   "why": "σε 1 site · -42% · λήγει αύριο"
   },
   {
    "id": "0baa5703c2f0",
@@ -3051,13 +3072,13 @@
    "drop": 30,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 31.0,
-   "why": "σε 1 site · -30% · λήγει σήμερα"
+   "score": 26.5,
+   "why": "σε 1 site · -30% · λήγει αύριο"
   },
   {
    "id": "d3af25fe30ea",
@@ -3077,7 +3098,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 50.0,
+   "score": 45.5,
    "why": "σε 1 site · -87%"
   },
   {
@@ -3098,7 +3119,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 50.0,
+   "score": 45.5,
    "why": "σε 1 site · -85%"
   },
   {
@@ -3119,7 +3140,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 48.5,
+   "score": 44.0,
    "why": "σε 1 site · -77%"
   },
   {
@@ -3140,7 +3161,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 47.5,
+   "score": 43.0,
    "why": "σε 1 site · -75%"
   },
   {
@@ -3156,13 +3177,13 @@
    "drop": 50,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 41.0,
-   "why": "σε 1 site · -50% · λήγει σήμερα"
+   "score": 36.5,
+   "why": "σε 1 site · -50% · λήγει αύριο"
   },
   {
    "id": "62227aa836d0",
@@ -3182,7 +3203,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 40.0,
+   "score": 35.5,
    "why": "σε 1 site · -60%"
   },
   {
@@ -3198,13 +3219,13 @@
    "drop": 34,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 33.0,
-   "why": "σε 1 site · -34% · λήγει σήμερα"
+   "score": 28.5,
+   "why": "σε 1 site · -34% · λήγει αύριο"
   },
   {
    "id": "08e8fc5f2569",
@@ -3219,13 +3240,13 @@
    "drop": 55,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 43.5,
-   "why": "σε 1 site · -55% · λήγει σήμερα"
+   "score": 39.0,
+   "why": "σε 1 site · -55% · λήγει αύριο"
   },
   {
    "id": "560e61e70894",
@@ -3240,13 +3261,13 @@
    "drop": 50,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 41.0,
-   "why": "σε 1 site · -50% · λήγει σήμερα"
+   "score": 36.5,
+   "why": "σε 1 site · -50% · λήγει αύριο"
   },
   {
    "id": "a64f38052b00",
@@ -3266,7 +3287,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 37.0,
+   "score": 32.5,
    "why": "σε 1 site · -54%"
   },
   {
@@ -3287,7 +3308,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 32.5,
+   "score": 28.0,
    "why": "σε 1 site · -45%"
   },
   {
@@ -3308,7 +3329,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 32.5,
+   "score": 28.0,
    "why": "σε 1 site · -45%"
   },
   {
@@ -3329,7 +3350,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 30.0,
+   "score": 25.5,
    "why": "σε 1 site · -40%"
   },
   {
@@ -3350,7 +3371,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 26.5,
+   "score": 22.0,
    "why": "σε 1 site · -33%"
   },
   {
@@ -3366,34 +3387,76 @@
    "drop": 38,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
+   "sources": [
+    "Tsibato"
+   ],
+   "source_count": 1,
+   "score": 30.5,
+   "why": "σε 1 site · -38% · λήγει αύριο"
+  },
+  {
+   "id": "70a474954942",
+   "title": "7,90€ από 14,90€ για μία Αντλία Λαδιού και Νερού με Μπαταρία, με παραλαβή ή δυνατότητα πανελλαδικής αποστολής στο χώρο σας από την Idea Hellas στη Νέα Ιωνία.",
+   "url": "https://www.tsibato.gr/dd/726/7-90-apo-14-90-gia-mia-antlia-ladiou-kai-nerou-me-mpataria-me-paralavi-i-dynatot",
+   "img": "https://www.tsibato.gr/img/f5/f55e2f17d9146f09f54c6089-640.webp",
+   "shop": "Donedeals",
+   "category": "Σούπερ Μάρκετ",
+   "subcategory": "Ποτά",
+   "price": 7.9,
+   "old_price": 14.9,
+   "drop": 47,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
    "score": 35.0,
-   "why": "σε 1 site · -38% · λήγει σήμερα"
+   "why": "σε 1 site · -47% · λήγει αύριο"
   },
   {
-   "id": "42a2de411598",
-   "title": "Από 79€ 1 ή 2 Συνεδρίες Κρυολιπόλυσης 3D για Αντιμετώπιση Τοπικού Πάχους, στο Beauty Elixir Med Lounge στα Μελίσσια.",
-   "url": "https://www.tsibato.gr/dd/634/apo-79-1-i-2-synedries-kryolipolysis-3d-gia-antimetopisi-topikou-pachous-sto-bea",
-   "img": "https://www.tsibato.gr/img/f3/f3ac6a4f38470c0292e8fbd5-640.webp",
+   "id": "5ca135462ec3",
+   "title": "7,50€ για ένα Υφασμάτινο Oxford Κάλυμμα Αυτοκινήτου 144x144cm για Κατοικίδια – Μαύρο, με παραλαβή από την Idea Hellas και δυνατότητα πανελλαδικής αποστολής στο χώρo σας.Κωδ:230.6784",
+   "url": "https://www.tsibato.gr/dd/477/7-50-gia-ena-yfasmatino-oxford-kalymma-avtokinitou-144x144cm-gia-katoikidia-mavr",
+   "img": "https://www.tsibato.gr/img/00/00df392794143c107d815aed-640.webp",
    "shop": "Donedeals",
    "category": "Σούπερ Μάρκετ",
-   "subcategory": "Τρόφιμα",
-   "price": 79.0,
-   "old_price": 99.0,
-   "drop": 20,
+   "subcategory": "Κατοικίδια",
+   "price": 7.5,
+   "old_price": 14.9,
+   "drop": 50,
    "votes": 0,
-   "published": "2026-12-14T03:31:07+02:00",
-   "expires": "14/12/2026",
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 33.5,
-   "why": "σε 1 site · -20% · λήγει σήμερα"
+   "score": 36.5,
+   "why": "σε 1 site · -50% · λήγει αύριο"
+  },
+  {
+   "id": "69f867cd47b9",
+   "title": "6,90€ για ένα Προστατευτικό Κάλυμμα Καναπέ για Κατοικίδια και Λεκέδες CouchCoat για διθέσιο καναπέ, με παραλαβή από την Idea Hellas και δυνατότητα πανελλαδικής αποστολής στο χώρο σας. Κωδ 230.1828",
+   "url": "https://www.tsibato.gr/dd/620/6-90-gia-ena-prostatevtiko-kalymma-kanape-gia-katoikidia-kai-lekedes-couchcoat-g",
+   "img": "https://www.tsibato.gr/img/5e/5e41eb30a7a2ab679f10a6aa-640.webp",
+   "shop": "Donedeals",
+   "category": "Σούπερ Μάρκετ",
+   "subcategory": "Κατοικίδια",
+   "price": 6.9,
+   "old_price": 11.9,
+   "drop": 42,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": "16/12/2026",
+   "sources": [
+    "Tsibato"
+   ],
+   "source_count": 1,
+   "score": 32.5,
+   "why": "σε 1 site · -42% · λήγει αύριο"
   },
   {
    "id": "3981726595e0",
@@ -3413,71 +3476,8 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 24.5,
+   "score": 20.0,
    "why": "σε 1 site · -29%"
-  },
-  {
-   "id": "70a474954942",
-   "title": "7,90€ από 14,90€ για μία Αντλία Λαδιού και Νερού με Μπαταρία, με παραλαβή ή δυνατότητα πανελλαδικής αποστολής στο χώρο σας από την Idea Hellas στη Νέα Ιωνία.",
-   "url": "https://www.tsibato.gr/dd/726/7-90-apo-14-90-gia-mia-antlia-ladiou-kai-nerou-me-mpataria-me-paralavi-i-dynatot",
-   "img": "https://www.tsibato.gr/img/f5/f55e2f17d9146f09f54c6089-640.webp",
-   "shop": "Donedeals",
-   "category": "Σούπερ Μάρκετ",
-   "subcategory": "Ποτά",
-   "price": 7.9,
-   "old_price": 14.9,
-   "drop": 47,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
-   "sources": [
-    "Tsibato"
-   ],
-   "source_count": 1,
-   "score": 39.5,
-   "why": "σε 1 site · -47% · λήγει σήμερα"
-  },
-  {
-   "id": "5ca135462ec3",
-   "title": "7,50€ για ένα Υφασμάτινο Oxford Κάλυμμα Αυτοκινήτου 144x144cm για Κατοικίδια – Μαύρο, με παραλαβή από την Idea Hellas και δυνατότητα πανελλαδικής αποστολής στο χώρo σας.Κωδ:230.6784",
-   "url": "https://www.tsibato.gr/dd/477/7-50-gia-ena-yfasmatino-oxford-kalymma-avtokinitou-144x144cm-gia-katoikidia-mavr",
-   "img": "https://www.tsibato.gr/img/00/00df392794143c107d815aed-640.webp",
-   "shop": "Donedeals",
-   "category": "Σούπερ Μάρκετ",
-   "subcategory": "Κατοικίδια",
-   "price": 7.5,
-   "old_price": 14.9,
-   "drop": 50,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
-   "sources": [
-    "Tsibato"
-   ],
-   "source_count": 1,
-   "score": 41.0,
-   "why": "σε 1 site · -50% · λήγει σήμερα"
-  },
-  {
-   "id": "69f867cd47b9",
-   "title": "6,90€ για ένα Προστατευτικό Κάλυμμα Καναπέ για Κατοικίδια και Λεκέδες CouchCoat για διθέσιο καναπέ, με παραλαβή από την Idea Hellas και δυνατότητα πανελλαδικής αποστολής στο χώρο σας. Κωδ 230.1828",
-   "url": "https://www.tsibato.gr/dd/620/6-90-gia-ena-prostatevtiko-kalymma-kanape-gia-katoikidia-kai-lekedes-couchcoat-g",
-   "img": "https://www.tsibato.gr/img/5e/5e41eb30a7a2ab679f10a6aa-640.webp",
-   "shop": "Donedeals",
-   "category": "Σούπερ Μάρκετ",
-   "subcategory": "Κατοικίδια",
-   "price": 6.9,
-   "old_price": 11.9,
-   "drop": 42,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
-   "sources": [
-    "Tsibato"
-   ],
-   "source_count": 1,
-   "score": 37.0,
-   "why": "σε 1 site · -42% · λήγει σήμερα"
   },
   {
    "id": "b429833a6e87",
@@ -3497,7 +3497,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 46.5,
+   "score": 42.0,
    "why": "σε 1 site · -73%"
   },
   {
@@ -3518,7 +3518,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 45.0,
+   "score": 40.5,
    "why": "σε 1 site · -70%"
   },
   {
@@ -3539,7 +3539,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 41.5,
+   "score": 37.0,
    "why": "σε 1 site · -63%"
   },
   {
@@ -3560,7 +3560,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 39.0,
+   "score": 34.5,
    "why": "σε 1 site · -58%"
   },
   {
@@ -3581,7 +3581,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 37.5,
+   "score": 33.0,
    "why": "σε 1 site · -55%"
   },
   {
@@ -3602,7 +3602,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -3623,7 +3623,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -3639,13 +3639,13 @@
    "drop": 70,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 51.0,
-   "why": "σε 1 site · -70% · λήγει σήμερα"
+   "score": 46.5,
+   "why": "σε 1 site · -70% · λήγει αύριο"
   },
   {
    "id": "7ebe23cf31cb",
@@ -3665,8 +3665,29 @@
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 50.0,
+   "score": 45.5,
    "why": "σε 1 site · -83%"
+  },
+  {
+   "id": "41c770cc9122",
+   "title": "3,9€ για μία Βάση Στήριξης Μηχανής – Ποδηλάτου για Κινητά & GPS, με παραλαβή από το Idea Hellas και δυνατότητα πανελλαδικής αποστολής στο χώρο σας.",
+   "url": "https://www.tsibato.gr/dd/472/3-9-gia-mia-vasi-stirixis-michanis-podilatou-gia-kinita-gps-me-paralavi-apo-to-i",
+   "img": "https://www.tsibato.gr/img/fa/faf0937452cef5e7d73a660f-640.webp",
+   "shop": "Donedeals",
+   "category": "Αθλητισμός & Γυμναστική",
+   "subcategory": "Ποδήλατα & Πατίνια",
+   "price": 3.9,
+   "old_price": 9.9,
+   "drop": 61,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": "16/12/2026",
+   "sources": [
+    "Tsibato"
+   ],
+   "source_count": 1,
+   "score": 42.0,
+   "why": "σε 1 site · -61% · λήγει αύριο"
   },
   {
    "id": "2ab16127150e",
@@ -3686,29 +3707,8 @@
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 48.0,
+   "score": 40.6,
    "why": "σε 1 site · -61%"
-  },
-  {
-   "id": "41c770cc9122",
-   "title": "3,9€ για μία Βάση Στήριξης Μηχανής – Ποδηλάτου για Κινητά & GPS, με παραλαβή από το Idea Hellas και δυνατότητα πανελλαδικής αποστολής στο χώρο σας.",
-   "url": "https://www.tsibato.gr/dd/472/3-9-gia-mia-vasi-stirixis-michanis-podilatou-gia-kinita-gps-me-paralavi-apo-to-i",
-   "img": "https://www.tsibato.gr/img/fa/faf0937452cef5e7d73a660f-640.webp",
-   "shop": "Donedeals",
-   "category": "Αθλητισμός & Γυμναστική",
-   "subcategory": "Ποδήλατα & Πατίνια",
-   "price": 3.9,
-   "old_price": 9.9,
-   "drop": 61,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
-   "sources": [
-    "Tsibato"
-   ],
-   "source_count": 1,
-   "score": 46.5,
-   "why": "σε 1 site · -61% · λήγει σήμερα"
   },
   {
    "id": "cdc0700a26bb",
@@ -3728,7 +3728,7 @@
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 45.0,
+   "score": 40.5,
    "why": "σε 1 site · -70%"
   },
   {
@@ -3749,7 +3749,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 44.5,
+   "score": 40.0,
    "why": "σε 1 site · -69%"
   },
   {
@@ -3770,7 +3770,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 44.5,
+   "score": 40.0,
    "why": "σε 1 site · -69%"
   },
   {
@@ -3791,8 +3791,29 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 38.0,
+   "score": 33.5,
    "why": "σε 1 site · -56%"
+  },
+  {
+   "id": "a505711f5c08",
+   "title": "4* Cezaria Hotel - Νεοκαισάρεια, Ιωάννινα ✦ -40% ✦ 3 Ημέρες (2 Διανυκτερεύσεις) ✦ 2 άτομα + 1 παιδί έως 6 ετών ✦ 2 ✦ Εορτές (21/12/2026 έως 07/01/2027) ✦ Early check in & Late check out κατόπιν διαθεσιμότητας!",
+   "url": "https://www.tsibato.gr/dd/41395/4-cezaria-hotel-neokaisareia-ioannina-40-3-imeres-2-dianykterevseis-2-atoma-1-pa",
+   "img": "https://www.tsibato.gr/img/86/8683b78ed4624974f8d18dac-640.webp",
+   "shop": "Ekdromi.gr",
+   "category": "Ταξίδια",
+   "subcategory": "Ξενοδοχεία",
+   "price": 68.0,
+   "old_price": 114.0,
+   "drop": 40,
+   "votes": 0,
+   "published": "2026-12-14T15:10:14+02:00",
+   "expires": "18/12/2026",
+   "sources": [
+    "Tsibato"
+   ],
+   "source_count": 1,
+   "score": 33.0,
+   "why": "σε 1 site · -40%"
   },
   {
    "id": "b42dcdf898f9",
@@ -3812,7 +3833,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 35.5,
+   "score": 31.0,
    "why": "σε 1 site · -51%"
   },
   {
@@ -3833,28 +3854,7 @@
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 35.0,
-   "why": "σε 1 site · -50%"
-  },
-  {
-   "id": "6762e92ff100",
-   "title": "Ύδρα, Πόρος, Αίγινα - Ημερήσια Κρουαζιέρα ✦ -50% ✦ 1 Ημέρες (0 Διανυκτερεύσεις) ✦ 1 άτομο + 1 παιδί έως 4 ετών ✦ 13 ✦ Καθημερινά έως 31/03/2027 ✦ Μοναδική απόδραση σε 3 νησιά με γεύμα & ζωντανή μουσική!",
-   "url": "https://www.tsibato.gr/dd/15918/ydra-poros-aigina-imerisia-krouaziera-50-1-imeres-0-dianykterevseis-1-atomo-1-pa",
-   "img": "https://www.tsibato.gr/img/c7/c7dc8fb4c41092774ed042b6-640.webp",
-   "shop": "Ekdromi.gr",
-   "category": "Ταξίδια",
-   "subcategory": "Κρουαζιέρες",
-   "price": 70.0,
-   "old_price": 141.0,
-   "drop": 50,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": "18/12/2026",
-   "sources": [
-    "Tsibato"
-   ],
-   "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -3875,29 +3875,8 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
-  },
-  {
-   "id": "e672e1af65bd",
-   "title": "4* Nevros Hotel Resort & Spa - Λίμνη Πλαστήρα ✦ -48% ✦ 2 Ημέρες (1 Διανυκτέρευση) ✦ 2 άτομα + 1 παιδί έως 5 ετών ✦ 2 ✦ έως 30/04/2027 ✦ Επιλέξτε 3 διανυκτερεύσεις και πληρώστε μόνο τις 2! Ελεύθερη χρήση κέντρου spa με υδρομασάζ - σάουνα - χαμάμ για 45'! ΔΩΡΟ ένα ζεμπίλι ξύλα!",
-   "url": "https://www.tsibato.gr/dd/15407/4-nevros-hotel-resort-spa-limni-plastira-48-2-imeres-1-dianykterevsi-2-atoma-1-p",
-   "img": "https://www.tsibato.gr/img/1d/1df5e56f722d4fa74ba2ae93-640.webp",
-   "shop": "Ekdromi.gr",
-   "category": "Ταξίδια",
-   "subcategory": "Ξενοδοχεία",
-   "price": 54.0,
-   "old_price": 103.85,
-   "drop": 48,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": "18/12/2026",
-   "sources": [
-    "Tsibato"
-   ],
-   "source_count": 1,
-   "score": 34.0,
-   "why": "σε 1 site · -48%"
   },
   {
    "id": "a233c43540c5",
@@ -3917,7 +3896,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 32.5,
+   "score": 28.0,
    "why": "σε 1 site · -45%"
   },
   {
@@ -3938,7 +3917,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 28.0,
+   "score": 23.5,
    "why": "σε 1 site · -36%"
   },
   {
@@ -3959,7 +3938,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 24.5,
+   "score": 20.0,
    "why": "σε 1 site · -29%"
   },
   {
@@ -3980,7 +3959,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 23.5,
+   "score": 19.0,
    "why": "σε 1 site · -27%"
   },
   {
@@ -4001,7 +3980,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 22.0,
+   "score": 17.5,
    "why": "σε 1 site · -24%"
   },
   {
@@ -4022,7 +4001,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 22.0,
+   "score": 17.5,
    "why": "σε 1 site · -24%"
   },
   {
@@ -4043,7 +4022,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -4064,7 +4043,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -4085,7 +4064,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -4106,7 +4085,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -4127,7 +4106,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -4148,7 +4127,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -4169,7 +4148,28 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
+   "why": "σε 1 site · -50%"
+  },
+  {
+   "id": "6762e92ff100",
+   "title": "Ύδρα, Πόρος, Αίγινα - Ημερήσια Κρουαζιέρα ✦ -50% ✦ 1 Ημέρες (0 Διανυκτερεύσεις) ✦ 1 άτομο + 1 παιδί έως 4 ετών ✦ 13 ✦ Καθημερινά έως 31/03/2027 ✦ Μοναδική απόδραση σε 3 νησιά με γεύμα & ζωντανή μουσική!",
+   "url": "https://www.tsibato.gr/dd/15918/ydra-poros-aigina-imerisia-krouaziera-50-1-imeres-0-dianykterevseis-1-atomo-1-pa",
+   "img": "https://www.tsibato.gr/img/c7/c7dc8fb4c41092774ed042b6-640.webp",
+   "shop": "Ekdromi.gr",
+   "category": "Ταξίδια",
+   "subcategory": "Κρουαζιέρες",
+   "price": 70.0,
+   "old_price": 141.0,
+   "drop": 50,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": "18/12/2026",
+   "sources": [
+    "Tsibato"
+   ],
+   "source_count": 1,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -4190,7 +4190,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 32.0,
+   "score": 27.5,
    "why": "σε 1 site · -44%"
   },
   {
@@ -4212,7 +4212,7 @@
     "Happydeals"
    ],
    "source_count": 2,
-   "score": 52.0,
+   "score": 47.5,
    "why": "σε 2 site · -73%"
   },
   {
@@ -4228,13 +4228,13 @@
    "drop": 72,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 52.0,
-   "why": "σε 1 site · -72% · λήγει σήμερα"
+   "score": 47.5,
+   "why": "σε 1 site · -72% · λήγει αύριο"
   },
   {
    "id": "e0c402845400",
@@ -4254,7 +4254,7 @@
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 50.0,
+   "score": 45.5,
    "why": "σε 1 site · -82%"
   },
   {
@@ -4275,7 +4275,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 47.0,
+   "score": 42.5,
    "why": "σε 1 site · -74%"
   },
   {
@@ -4296,7 +4296,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 45.0,
+   "score": 40.5,
    "why": "σε 1 site · -70%"
   },
   {
@@ -4317,7 +4317,7 @@
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 44.5,
+   "score": 40.0,
    "why": "σε 1 site · -69%"
   },
   {
@@ -4339,7 +4339,7 @@
     "Happydeals"
    ],
    "source_count": 2,
-   "score": 43.0,
+   "score": 38.5,
    "why": "σε 2 site · -55%"
   },
   {
@@ -4360,7 +4360,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 41.5,
+   "score": 37.0,
    "why": "σε 1 site · -63%"
   },
   {
@@ -4381,7 +4381,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 39.5,
+   "score": 35.0,
    "why": "σε 1 site · -59%"
   },
   {
@@ -4402,7 +4402,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 38.0,
+   "score": 33.5,
    "why": "σε 1 site · -56%"
   },
   {
@@ -4423,7 +4423,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 35.5,
+   "score": 31.0,
    "why": "σε 1 site · -51%"
   },
   {
@@ -4444,7 +4444,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -4466,7 +4466,7 @@
     "Happydeals"
    ],
    "source_count": 2,
-   "score": 40.5,
+   "score": 36.0,
    "why": "σε 2 site · -50%"
   },
   {
@@ -4487,7 +4487,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 39.5,
+   "score": 35.0,
    "why": "σε 1 site · -59%"
   },
   {
@@ -4508,7 +4508,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 35.5,
+   "score": 31.0,
    "why": "σε 1 site · -51%"
   },
   {
@@ -4529,7 +4529,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -4550,7 +4550,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -4571,7 +4571,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 29.0,
+   "score": 24.5,
    "why": "σε 1 site · -38%"
   },
   {
@@ -4592,7 +4592,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 29.0,
+   "score": 24.5,
    "why": "σε 1 site · -38%"
   },
   {
@@ -4608,13 +4608,13 @@
    "drop": 51,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 41.5,
-   "why": "σε 1 site · -51% · λήγει σήμερα"
+   "score": 37.0,
+   "why": "σε 1 site · -51% · λήγει αύριο"
   },
   {
    "id": "31d9ee1f3971",
@@ -4634,7 +4634,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 32.5,
+   "score": 28.0,
    "why": "σε 1 site · -45%"
   },
   {
@@ -4655,7 +4655,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 25.5,
+   "score": 21.0,
    "why": "σε 1 site · -31%"
   },
   {
@@ -4676,7 +4676,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -4697,7 +4697,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 31.5,
+   "score": 27.0,
    "why": "σε 1 site · -43%"
   },
   {
@@ -4718,7 +4718,7 @@
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 39.5,
+   "score": 35.0,
    "why": "σε 1 site · -59%"
   },
   {
@@ -4739,30 +4739,8 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
-  },
-  {
-   "id": "9be1e6e632cd",
-   "title": "Από 30€ για 6 Συνεδρίες Aποτρίχωσης για άνδρες και γυναίκες με με Laser Re-Nova τελευταίας τεχνολογίας για οριστική απαλλαγή από την ανεπιθύμητη τριχοφυία, κατάλληλο για όλους τους τύπους δέρματος, στο υπερσύγχρονο κέντρο κοσμητικής ιατρικής αισθητικ",
-   "url": "https://www.alepouditsa.gr/katastimata/donedeals/apo-30-gia-6-synedries-apotrichosis-gia-andres-kai-gynaikes-me-me-laser-re-nova-teleftaias-technologias-gia-oristiki-apa-7767/",
-   "img": "https://www.donedeals.gr/image_deals/deals/2020/1013/16026061406917.jpg",
-   "shop": "Donedeals",
-   "category": "Υπηρεσίες & Μασάζ",
-   "subcategory": "Αισθητική",
-   "price": 30.0,
-   "old_price": 270.0,
-   "drop": 89,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
-   "sources": [
-    "Αλεπουδίτσα",
-    "Tsibato"
-   ],
-   "source_count": 2,
-   "score": 61.5,
-   "why": "σε 2 site · -89% · λήγει σήμερα"
   },
   {
    "id": "ae9918cc0086",
@@ -4777,14 +4755,78 @@
    "drop": 89,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Αλεπουδίτσα",
     "Tsibato"
    ],
    "source_count": 2,
-   "score": 61.5,
-   "why": "σε 2 site · -89% · λήγει σήμερα"
+   "score": 57.0,
+   "why": "σε 2 site · -89% · λήγει αύριο"
+  },
+  {
+   "id": "9be1e6e632cd",
+   "title": "Από 30€ για 6 Συνεδρίες Aποτρίχωσης για άνδρες και γυναίκες με με Laser Re-Nova τελευταίας τεχνολογίας για οριστική απαλλαγή από την ανεπιθύμητη τριχοφυία, κατάλληλο για όλους τους τύπους δέρματος, στο υπερσύγχρονο κέντρο κοσμητικής ιατρικής αισθητικ",
+   "url": "https://www.alepouditsa.gr/katastimata/donedeals/apo-30-gia-6-synedries-apotrichosis-gia-andres-kai-gynaikes-me-me-laser-re-nova-teleftaias-technologias-gia-oristiki-apa-7767/",
+   "img": "https://www.donedeals.gr/image_deals/deals/2020/1013/16026061406917.jpg",
+   "shop": "Donedeals",
+   "category": "Υπηρεσίες & Μασάζ",
+   "subcategory": "Αισθητική",
+   "price": 30.0,
+   "old_price": 270.0,
+   "drop": 89,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": "16/12/2026",
+   "sources": [
+    "Αλεπουδίτσα",
+    "Tsibato"
+   ],
+   "source_count": 2,
+   "score": 57.0,
+   "why": "σε 2 site · -89% · λήγει αύριο"
+  },
+  {
+   "id": "e0461e52d72c",
+   "title": "Μασάζ Κυτταρίτιδας με τη Μέθοδο της Μαδεροθεραπείας, σε Prive Ατομική Καμπίνα, για ﻿αντιμετώπιση της κυτταρίτιδας και σύσφιξη του δέρματος, στην Πολίχνη!",
+   "url": "https://www.goldmall.gr/massage-kyttaritidas-maderotherapeia-dk-beauty-club-44721",
+   "img": "https://www.goldmall.gr/portal-img/deal-tile/29/maderotherapeia-22.jpg",
+   "shop": "DK Beauty Club",
+   "category": "Υπηρεσίες & Μασάζ",
+   "subcategory": "Μασάζ & Spa",
+   "price": 34.9,
+   "old_price": 120.0,
+   "drop": 71,
+   "votes": 0,
+   "published": "2026-12-15T09:14:56+02:00",
+   "expires": null,
+   "sources": [
+    "Goldmall"
+   ],
+   "source_count": 1,
+   "score": 53.0,
+   "why": "σε 1 site · -71%"
+  },
+  {
+   "id": "427141514db2",
+   "title": "Θεσσαλονίκη! Ανταύγειες ή Ombre + Χτένισμα",
+   "url": "https://www.alepouditsa.gr/katastimata/dealway/thessaloniki-antavgeies-i-ombre-chtenisma-7725/",
+   "img": "https://www.dealway.gr/images/detailed/1/ombre.jpg",
+   "shop": "Dealway",
+   "category": "Υπηρεσίες & Μασάζ",
+   "subcategory": "Κομμωτήριο",
+   "price": 16.0,
+   "old_price": 50.0,
+   "drop": 68,
+   "votes": 0,
+   "published": "2026-12-15T09:14:56+02:00",
+   "expires": null,
+   "sources": [
+    "Αλεπουδίτσα"
+   ],
+   "source_count": 1,
+   "score": 51.5,
+   "why": "σε 1 site · -68%"
   },
   {
    "id": "4e0f634f7f74",
@@ -4804,7 +4846,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 50.0,
+   "score": 45.5,
    "why": "σε 1 site · -90%"
   },
   {
@@ -4825,28 +4867,7 @@
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 50.0,
-   "why": "σε 1 site · -88%"
-  },
-  {
-   "id": "ba64931f50a3",
-   "title": "Συνεδρία Μασάζ Προσώπου Gua Sha ( Γκουασά )",
-   "url": "https://www.alepouditsa.gr/katastimata/dealway/synedria-masaz-prosopou-gua-sha-gkouasa-7717/",
-   "img": "https://www.dealway.gr/images/detailed/2/1234-4.jpg",
-   "shop": "Dealway",
-   "category": "Υπηρεσίες & Μασάζ",
-   "subcategory": "Μασάζ & Spa",
-   "price": 9.9,
-   "old_price": 80.0,
-   "drop": 88,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": null,
-   "sources": [
-    "Αλεπουδίτσα"
-   ],
-   "source_count": 1,
-   "score": 50.0,
+   "score": 45.5,
    "why": "σε 1 site · -88%"
   },
   {
@@ -4867,8 +4888,73 @@
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 49.5,
+   "score": 45.0,
    "why": "σε 1 site · -79%"
+  },
+  {
+   "id": "68516e304df6",
+   "title": "12€ από 50€ (-76%) για ένα Μασάζ διάρκειας 60' με επιλογή από Κυτταρίτιδας ή Λεμφικό, στο κέντρο ομορφιάς Beauty Center στo Tαύρο, πλησίον ΗΣΑΠ .",
+   "url": "https://www.tsibato.gr/dd/752/12-apo-50-76-gia-ena-masaz-diarkeias-60-me-epilogi-apo-kyttaritidas-i-lemfiko-st",
+   "img": "https://www.tsibato.gr/img/01/01598c9dc77a73636757469e-640.webp",
+   "shop": "Donedeals",
+   "category": "Υπηρεσίες & Μασάζ",
+   "subcategory": "Μασάζ & Spa",
+   "price": 12.0,
+   "old_price": 50.0,
+   "drop": 76,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": "16/12/2026",
+   "sources": [
+    "Tsibato",
+    "Happydeals"
+   ],
+   "source_count": 2,
+   "score": 55.0,
+   "why": "σε 2 site · -76% · λήγει αύριο"
+  },
+  {
+   "id": "571dfa4e825e",
+   "title": "17€ από 60€ (-72%) για έναν Βαθύ Καθαρισμό Προσώπου με ατμό, υψίσυχνα, μασάζ, μάσκα και θεραπεία αντιηλιακών φίλτρων, συνολικής διάρκειας 60', στο κέντρο ομορφιάς Beauty Center στo Tαύρο, πλησίον ΗΣΑΠ.",
+   "url": "https://www.tsibato.gr/dd/635/17-apo-60-72-gia-enan-vathy-katharismo-prosopou-me-atmo-ypsisychna-masaz-maska-k",
+   "img": "https://www.tsibato.gr/img/c6/c6a01f9a29220dbc1a2478c0-640.webp",
+   "shop": "Donedeals",
+   "category": "Υπηρεσίες & Μασάζ",
+   "subcategory": "Μασάζ & Spa",
+   "price": 17.0,
+   "old_price": 60.0,
+   "drop": 72,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": "16/12/2026",
+   "sources": [
+    "Tsibato",
+    "Happydeals"
+   ],
+   "source_count": 2,
+   "score": 53.0,
+   "why": "σε 2 site · -72% · λήγει αύριο"
+  },
+  {
+   "id": "ba64931f50a3",
+   "title": "Συνεδρία Μασάζ Προσώπου Gua Sha ( Γκουασά )",
+   "url": "https://www.alepouditsa.gr/katastimata/dealway/synedria-masaz-prosopou-gua-sha-gkouasa-7717/",
+   "img": "https://www.dealway.gr/images/detailed/2/1234-4.jpg",
+   "shop": "Dealway",
+   "category": "Υπηρεσίες & Μασάζ",
+   "subcategory": "Μασάζ & Spa",
+   "price": 9.9,
+   "old_price": 80.0,
+   "drop": 88,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": null,
+   "sources": [
+    "Αλεπουδίτσα"
+   ],
+   "source_count": 1,
+   "score": 45.5,
+   "why": "σε 1 site · -88%"
   },
   {
    "id": "7f8ed6a11ff4",
@@ -4888,52 +4974,8 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 49.5,
+   "score": 45.0,
    "why": "σε 1 site · -79%"
-  },
-  {
-   "id": "68516e304df6",
-   "title": "12€ από 50€ (-76%) για ένα Μασάζ διάρκειας 60' με επιλογή από Κυτταρίτιδας ή Λεμφικό, στο κέντρο ομορφιάς Beauty Center στo Tαύρο, πλησίον ΗΣΑΠ .",
-   "url": "https://www.tsibato.gr/dd/752/12-apo-50-76-gia-ena-masaz-diarkeias-60-me-epilogi-apo-kyttaritidas-i-lemfiko-st",
-   "img": "https://www.tsibato.gr/img/01/01598c9dc77a73636757469e-640.webp",
-   "shop": "Donedeals",
-   "category": "Υπηρεσίες & Μασάζ",
-   "subcategory": "Μασάζ & Spa",
-   "price": 12.0,
-   "old_price": 50.0,
-   "drop": 76,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
-   "sources": [
-    "Tsibato",
-    "Happydeals"
-   ],
-   "source_count": 2,
-   "score": 59.5,
-   "why": "σε 2 site · -76% · λήγει σήμερα"
-  },
-  {
-   "id": "571dfa4e825e",
-   "title": "17€ από 60€ (-72%) για έναν Βαθύ Καθαρισμό Προσώπου με ατμό, υψίσυχνα, μασάζ, μάσκα και θεραπεία αντιηλιακών φίλτρων, συνολικής διάρκειας 60', στο κέντρο ομορφιάς Beauty Center στo Tαύρο, πλησίον ΗΣΑΠ.",
-   "url": "https://www.tsibato.gr/dd/635/17-apo-60-72-gia-enan-vathy-katharismo-prosopou-me-atmo-ypsisychna-masaz-maska-k",
-   "img": "https://www.tsibato.gr/img/c6/c6a01f9a29220dbc1a2478c0-640.webp",
-   "shop": "Donedeals",
-   "category": "Υπηρεσίες & Μασάζ",
-   "subcategory": "Μασάζ & Spa",
-   "price": 17.0,
-   "old_price": 60.0,
-   "drop": 72,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
-   "sources": [
-    "Tsibato",
-    "Happydeals"
-   ],
-   "source_count": 2,
-   "score": 57.5,
-   "why": "σε 2 site · -72% · λήγει σήμερα"
   },
   {
    "id": "38b8ff2d6ea8",
@@ -4953,29 +4995,8 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 47.5,
+   "score": 43.0,
    "why": "σε 1 site · -75%"
-  },
-  {
-   "id": "e5ac7a33d17b",
-   "title": "17€ από 60€ για βαθύ καθαρισμό προσώπου με ατμό, υψίσυχνα, μασάζ προσώπου & θεραπεία αντιηλιακών φίλτρων, στο \"DermaCollagen\" στην Γλυφάδα",
-   "url": "https://www.happydeals.gr/deals.php?id=7043",
-   "img": "https://www.happydeals.gr/image_deals/thumb/deals/2020/0228/15829046198071.jpg",
-   "shop": "",
-   "category": "Υπηρεσίες & Μασάζ",
-   "subcategory": "Μασάζ & Spa",
-   "price": 17.0,
-   "old_price": 60.0,
-   "drop": 72,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": "08/01/2027",
-   "sources": [
-    "Happydeals"
-   ],
-   "source_count": 1,
-   "score": 46.0,
-   "why": "σε 1 site · -72%"
   },
   {
    "id": "f70d039218a6",
@@ -4990,14 +5011,14 @@
    "drop": 84,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Αλεπουδίτσα",
     "Tsibato"
    ],
    "source_count": 2,
-   "score": 61.5,
-   "why": "σε 2 site · -84% · λήγει σήμερα"
+   "score": 57.0,
+   "why": "σε 2 site · -84% · λήγει αύριο"
   },
   {
    "id": "a1cedda8e082",
@@ -5017,7 +5038,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 43.5,
+   "score": 39.0,
    "why": "σε 1 site · -67%"
   },
   {
@@ -5038,7 +5059,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 35.5,
+   "score": 31.0,
    "why": "σε 1 site · -51%"
   },
   {
@@ -5059,155 +5080,8 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
-  },
-  {
-   "id": "2fa045ff092c",
-   "title": "Παράσταση Θεάτρου Σκιών «Τα Χριστούγεννα του Καραγκιόζη»! Στο Θέατρο «Γραμμές Τέχνης», στην Πάτρα, Σάββατο 19 Δεκεμβρίου!",
-   "url": "https://www.goldmall.gr/xristougenna-karagiozi-grammes-texnis-patra-95429",
-   "img": "https://www.goldmall.gr/portal-img/deal-tile/47/xristougenna-karagiozi-1.jpg",
-   "shop": "Τα Χριστούγεννα του Καραγκιόζη",
-   "category": "Υπηρεσίες & Μασάζ",
-   "subcategory": "Διασκέδαση",
-   "price": 4.0,
-   "old_price": 7.0,
-   "drop": 43,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": null,
-   "sources": [
-    "Goldmall"
-   ],
-   "source_count": 1,
-   "score": 31.5,
-   "why": "σε 1 site · -43%"
-  },
-  {
-   "id": "e16b7dd96800",
-   "title": "Θεατρική Παράσταση «Πριγκίπιssες»! Στο Θέατρο «Γραμμές Τέχνης», στην Πάτρα, Σάββατο 12 & Κυριακή 13 Δεκεμβρίου!",
-   "url": "https://www.goldmall.gr/prigipisses-grammes-texnis-patra-95426",
-   "img": "https://www.goldmall.gr/portal-img/deal-tile/47/prigkipisses-patra.jpg",
-   "shop": "Πριγκίπιssες",
-   "category": "Υπηρεσίες & Μασάζ",
-   "subcategory": "Διασκέδαση",
-   "price": 10.0,
-   "old_price": 16.0,
-   "drop": 38,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": null,
-   "sources": [
-    "Goldmall"
-   ],
-   "source_count": 1,
-   "score": 29.0,
-   "why": "σε 1 site · -38%"
-  },
-  {
-   "id": "976ee3dfec99",
-   "title": "Θεατρική Παράσταση «Υπόθεση Λουρσίν»! Στο Θέατρο «Γραμμές Τέχνης», στην Πάτρα, την Κυριακή 3 Ιανουαρίου!",
-   "url": "https://www.goldmall.gr/ypothesi-loursin-grammes-texnis-patra-95434",
-   "img": "https://www.goldmall.gr/portal-img/deal-tile/47/loursin-4-roHl0.jpg",
-   "shop": "Υπόθεση Λουρσίν",
-   "category": "Υπηρεσίες & Μασάζ",
-   "subcategory": "Διασκέδαση",
-   "price": 10.0,
-   "old_price": 16.0,
-   "drop": 38,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": null,
-   "sources": [
-    "Goldmall"
-   ],
-   "source_count": 1,
-   "score": 29.0,
-   "why": "σε 1 site · -38%"
-  },
-  {
-   "id": "92bf91f1d9e6",
-   "title": "Θεατρική Παράσταση «Ιστορίες να Σκεφτείς»! Στο Θέατρο «Γραμμές Τέχνης», στην Πάτρα, Δευτέρα 28 Δεκεμβρίου!",
-   "url": "https://www.goldmall.gr/istories-na-skefteis-grammes-texnis-patra-95431",
-   "img": "https://www.goldmall.gr/portal-img/deal-tile/47/istories-1-cKYPy.jpg",
-   "shop": "Ιστορίες να Σκεφτείς",
-   "category": "Υπηρεσίες & Μασάζ",
-   "subcategory": "Διασκέδαση",
-   "price": 10.0,
-   "old_price": 16.0,
-   "drop": 38,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": null,
-   "sources": [
-    "Goldmall"
-   ],
-   "source_count": 1,
-   "score": 29.0,
-   "why": "σε 1 site · -38%"
-  },
-  {
-   "id": "36df5e84eeff",
-   "title": "Aπό 7€ «Η Πεντάμορφη & το Τέρας» Η Μεγάλη Ονειρική Παραγωγή για Μικρούς & Μεγάλους, για 4ο Χρόνο στο Θέατρο Αυλαία στο Πασαλιμάνι.",
-   "url": "https://www.tsibato.gr/dd/826/apo-7-i-pentamorfi-to-teras-i-megali-oneiriki-paragogi-gia-mikrous-megalous-gia",
-   "img": "https://www.tsibato.gr/img/30/30f528ba370ad9673f6a1df0-640.webp",
-   "shop": "Donedeals",
-   "category": "Υπηρεσίες & Μασάζ",
-   "subcategory": "Διασκέδαση",
-   "price": 7.0,
-   "old_price": 9.0,
-   "drop": 22,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
-   "sources": [
-    "Tsibato"
-   ],
-   "source_count": 1,
-   "score": 27.0,
-   "why": "σε 1 site · -22% · λήγει σήμερα"
-  },
-  {
-   "id": "8aa5261d6523",
-   "title": "Θεατρική Παράσταση «Check in για 2»! Η κωμωδία του Μάκη Τσούφη, με τους Κωνσταντίνο Καζάκο και Ιωάννα Πηλιχού, σε Περιοδεία, από 14 Δεκεμβρίου έως 31 Ιανουαρίου!",
-   "url": "https://www.goldmall.gr/check-in-gia-2-periodeia-95571",
-   "img": "https://www.goldmall.gr/portal-img/deal-tile/47/check-in-21.jpg",
-   "shop": "Check in για 2",
-   "category": "Υπηρεσίες & Μασάζ",
-   "subcategory": "Διασκέδαση",
-   "price": 12.0,
-   "old_price": 18.0,
-   "drop": 33,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": null,
-   "sources": [
-    "Goldmall"
-   ],
-   "source_count": 1,
-   "score": 26.5,
-   "why": "σε 1 site · -33%"
-  },
-  {
-   "id": "ad48e28a0ed6",
-   "title": "Θεατρική Παράσταση «Η Γέννηση ενός Φασίστα - Η Απολογία του Θεόφιλου Τσάφου»! Στο Θέατρο «Γραμμές Τέχνης», στην Πάτρα, την Παρασκευή 22 Ιανουαρίου!",
-   "url": "https://www.goldmall.gr/i-gennisi-enos-fasista-grammes-texnis-patra-95437",
-   "img": "https://www.goldmall.gr/portal-img/deal-tile/47/fasistas-21.jpg",
-   "shop": "Η Γέννηση ενός Φασίστα - Η Απολογία του Θεόφιλου Τσάφου",
-   "category": "Υπηρεσίες & Μασάζ",
-   "subcategory": "Διασκέδαση",
-   "price": 10.0,
-   "old_price": 15.0,
-   "drop": 33,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": null,
-   "sources": [
-    "Goldmall"
-   ],
-   "source_count": 1,
-   "score": 26.5,
-   "why": "σε 1 site · -33%"
   },
   {
    "id": "f4361e3a5adb",
@@ -5227,7 +5101,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 47.5,
+   "score": 43.0,
    "why": "σε 1 site · -75%"
   },
   {
@@ -5248,7 +5122,7 @@
     "Αλεπουδίτσα"
    ],
    "source_count": 1,
-   "score": 46.0,
+   "score": 41.5,
    "why": "σε 1 site · -72%"
   },
   {
@@ -5269,7 +5143,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 40.0,
+   "score": 35.5,
    "why": "σε 1 site · -60%"
   },
   {
@@ -5290,7 +5164,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 38.0,
+   "score": 33.5,
    "why": "σε 1 site · -56%"
   },
   {
@@ -5311,7 +5185,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -5332,20 +5206,20 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 34.0,
+   "score": 29.5,
    "why": "σε 1 site · -48%"
   },
   {
-   "id": "61c1e6f4fea7",
-   "title": "Λούσιμο, Θεραπεία (Eνυδάτωσης, Aναδόμησης, Tριχόπτωσης, Kολαγόνου, Kερατίνης), Χτένισμα & δυνατότητα για Κούρεμα & Βαφή, στην περιοχή Μαρτίου!",
-   "url": "https://www.goldmall.gr/lousimo-kourema-xtenisma-vafi-blanc-beauty-salon-78958",
-   "img": "https://www.goldmall.gr/portal-img/deal-tile/30/blanc2.jpg",
-   "shop": "Blanc Beauty Salon",
+   "id": "2fa045ff092c",
+   "title": "Παράσταση Θεάτρου Σκιών «Τα Χριστούγεννα του Καραγκιόζη»! Στο Θέατρο «Γραμμές Τέχνης», στην Πάτρα, Σάββατο 19 Δεκεμβρίου!",
+   "url": "https://www.goldmall.gr/xristougenna-karagiozi-grammes-texnis-patra-95429",
+   "img": "https://www.goldmall.gr/portal-img/deal-tile/47/xristougenna-karagiozi-1.jpg",
+   "shop": "Τα Χριστούγεννα του Καραγκιόζη",
    "category": "Υπηρεσίες & Μασάζ",
-   "subcategory": "Κομμωτήριο",
-   "price": 12.9,
-   "old_price": 22.0,
-   "drop": 41,
+   "subcategory": "Διασκέδαση",
+   "price": 4.0,
+   "old_price": 7.0,
+   "drop": 43,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
    "expires": null,
@@ -5353,8 +5227,134 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 30.5,
-   "why": "σε 1 site · -41%"
+   "score": 27.0,
+   "why": "σε 1 site · -43%"
+  },
+  {
+   "id": "976ee3dfec99",
+   "title": "Θεατρική Παράσταση «Υπόθεση Λουρσίν»! Στο Θέατρο «Γραμμές Τέχνης», στην Πάτρα, την Κυριακή 3 Ιανουαρίου!",
+   "url": "https://www.goldmall.gr/ypothesi-loursin-grammes-texnis-patra-95434",
+   "img": "https://www.goldmall.gr/portal-img/deal-tile/47/loursin-4-roHl0.jpg",
+   "shop": "Υπόθεση Λουρσίν",
+   "category": "Υπηρεσίες & Μασάζ",
+   "subcategory": "Διασκέδαση",
+   "price": 10.0,
+   "old_price": 16.0,
+   "drop": 38,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": null,
+   "sources": [
+    "Goldmall"
+   ],
+   "source_count": 1,
+   "score": 24.5,
+   "why": "σε 1 site · -38%"
+  },
+  {
+   "id": "92bf91f1d9e6",
+   "title": "Θεατρική Παράσταση «Ιστορίες να Σκεφτείς»! Στο Θέατρο «Γραμμές Τέχνης», στην Πάτρα, Δευτέρα 28 Δεκεμβρίου!",
+   "url": "https://www.goldmall.gr/istories-na-skefteis-grammes-texnis-patra-95431",
+   "img": "https://www.goldmall.gr/portal-img/deal-tile/47/istories-1-cKYPy.jpg",
+   "shop": "Ιστορίες να Σκεφτείς",
+   "category": "Υπηρεσίες & Μασάζ",
+   "subcategory": "Διασκέδαση",
+   "price": 10.0,
+   "old_price": 16.0,
+   "drop": 38,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": null,
+   "sources": [
+    "Goldmall"
+   ],
+   "source_count": 1,
+   "score": 24.5,
+   "why": "σε 1 site · -38%"
+  },
+  {
+   "id": "36df5e84eeff",
+   "title": "Aπό 7€ «Η Πεντάμορφη & το Τέρας» Η Μεγάλη Ονειρική Παραγωγή για Μικρούς & Μεγάλους, για 4ο Χρόνο στο Θέατρο Αυλαία στο Πασαλιμάνι.",
+   "url": "https://www.tsibato.gr/dd/826/apo-7-i-pentamorfi-to-teras-i-megali-oneiriki-paragogi-gia-mikrous-megalous-gia",
+   "img": "https://www.tsibato.gr/img/30/30f528ba370ad9673f6a1df0-640.webp",
+   "shop": "Donedeals",
+   "category": "Υπηρεσίες & Μασάζ",
+   "subcategory": "Διασκέδαση",
+   "price": 7.0,
+   "old_price": 9.0,
+   "drop": 22,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": "16/12/2026",
+   "sources": [
+    "Tsibato"
+   ],
+   "source_count": 1,
+   "score": 22.5,
+   "why": "σε 1 site · -22% · λήγει αύριο"
+  },
+  {
+   "id": "8aa5261d6523",
+   "title": "Θεατρική Παράσταση «Check in για 2»! Η κωμωδία του Μάκη Τσούφη, με τους Κωνσταντίνο Καζάκο και Ιωάννα Πηλιχού, σε Περιοδεία, από 14 Δεκεμβρίου έως 31 Ιανουαρίου!",
+   "url": "https://www.goldmall.gr/check-in-gia-2-periodeia-95571",
+   "img": "https://www.goldmall.gr/portal-img/deal-tile/47/check-in-21.jpg",
+   "shop": "Check in για 2",
+   "category": "Υπηρεσίες & Μασάζ",
+   "subcategory": "Διασκέδαση",
+   "price": 12.0,
+   "old_price": 18.0,
+   "drop": 33,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": null,
+   "sources": [
+    "Goldmall"
+   ],
+   "source_count": 1,
+   "score": 22.0,
+   "why": "σε 1 site · -33%"
+  },
+  {
+   "id": "ad48e28a0ed6",
+   "title": "Θεατρική Παράσταση «Η Γέννηση ενός Φασίστα - Η Απολογία του Θεόφιλου Τσάφου»! Στο Θέατρο «Γραμμές Τέχνης», στην Πάτρα, την Παρασκευή 22 Ιανουαρίου!",
+   "url": "https://www.goldmall.gr/i-gennisi-enos-fasista-grammes-texnis-patra-95437",
+   "img": "https://www.goldmall.gr/portal-img/deal-tile/47/fasistas-21.jpg",
+   "shop": "Η Γέννηση ενός Φασίστα - Η Απολογία του Θεόφιλου Τσάφου",
+   "category": "Υπηρεσίες & Μασάζ",
+   "subcategory": "Διασκέδαση",
+   "price": 10.0,
+   "old_price": 15.0,
+   "drop": 33,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": null,
+   "sources": [
+    "Goldmall"
+   ],
+   "source_count": 1,
+   "score": 22.0,
+   "why": "σε 1 site · -33%"
+  },
+  {
+   "id": "ac976745a434",
+   "title": "12€ γιατην Νέα Μουσικοακροβατική Παράσταση «DREAM» by Nefelopetra, στο Θέατρο Αυλαία στο Πασαλιμάνι.",
+   "url": "https://www.tsibato.gr/dd/38917/12-giatin-nea-mousikoakrovatiki-parastasi-dream-by-nefelopetra-sto-theatro-avlai",
+   "img": "https://www.tsibato.gr/img/39/39091346475e13042d0c1d6d-640.webp",
+   "shop": "Donedeals",
+   "category": "Υπηρεσίες & Μασάζ",
+   "subcategory": "Διασκέδαση",
+   "price": 12.0,
+   "old_price": 15.0,
+   "drop": 20,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": "16/12/2026",
+   "sources": [
+    "Tsibato"
+   ],
+   "source_count": 1,
+   "score": 21.5,
+   "why": "σε 1 site · -20% · λήγει αύριο"
   },
   {
    "id": "503759036089",
@@ -5374,7 +5374,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 45.5,
+   "score": 41.0,
    "why": "σε 1 site · -71%"
   },
   {
@@ -5395,7 +5395,7 @@
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 40.0,
+   "score": 35.5,
    "why": "σε 1 site · -60%"
   },
   {
@@ -5416,7 +5416,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 40.0,
+   "score": 35.5,
    "why": "σε 1 site · -60%"
   },
   {
@@ -5437,7 +5437,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 40.0,
+   "score": 35.5,
    "why": "σε 1 site · -60%"
   },
   {
@@ -5458,7 +5458,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -5479,7 +5479,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 33.0,
+   "score": 28.5,
    "why": "σε 1 site · -46%"
   },
   {
@@ -5500,7 +5500,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 29.0,
+   "score": 24.5,
    "why": "σε 1 site · -38%"
   },
   {
@@ -5516,14 +5516,14 @@
    "drop": 86,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Αλεπουδίτσα",
     "Tsibato"
    ],
    "source_count": 2,
-   "score": 61.5,
-   "why": "σε 2 site · -86% · λήγει σήμερα"
+   "score": 57.0,
+   "why": "σε 2 site · -86% · λήγει αύριο"
   },
   {
    "id": "0acf36c05932",
@@ -5538,13 +5538,13 @@
    "drop": 50,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 41.0,
-   "why": "σε 1 site · -50% · λήγει σήμερα"
+   "score": 36.5,
+   "why": "σε 1 site · -50% · λήγει αύριο"
   },
   {
    "id": "4ff441a85474",
@@ -5564,7 +5564,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 40.0,
+   "score": 35.5,
    "why": "σε 1 site · -60%"
   },
   {
@@ -5585,7 +5585,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -5601,14 +5601,14 @@
    "drop": 84,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Αλεπουδίτσα",
     "Tsibato"
    ],
    "source_count": 2,
-   "score": 61.5,
-   "why": "σε 2 site · -84% · λήγει σήμερα"
+   "score": 57.0,
+   "why": "σε 2 site · -84% · λήγει αύριο"
   },
   {
    "id": "f41162e4570e",
@@ -5628,8 +5628,29 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 50.0,
+   "score": 45.5,
    "why": "σε 1 site · -82%"
+  },
+  {
+   "id": "b2d0eb85119c",
+   "title": "30€ από 60€ (-50%) Φαγητό με Πλούσιο Μενού 2 Ατόμων, Απεριόριστο Κρασί & Live Μουσική, στο «Igodo» στο Περιστέρι.",
+   "url": "https://www.tsibato.gr/dd/40384/30-apo-60-50-fagito-me-plousio-menou-2-atomon-aperioristo-krasi-live-mousiki-sto",
+   "img": "https://www.tsibato.gr/img/4a/4a15f8e0f57d47f07e26428a-640.webp",
+   "shop": "Donedeals",
+   "category": "Φαγητό",
+   "subcategory": "Ποτά & Bars",
+   "price": 30.0,
+   "old_price": 60.0,
+   "drop": 50,
+   "votes": 0,
+   "published": "2026-12-08T20:26:00+02:00",
+   "expires": "16/12/2026",
+   "sources": [
+    "Tsibato"
+   ],
+   "source_count": 1,
+   "score": 36.5,
+   "why": "σε 1 site · -50% · λήγει αύριο"
   },
   {
    "id": "b81d276b0610",
@@ -5649,29 +5670,8 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 37.5,
+   "score": 33.0,
    "why": "σε 1 site · -55%"
-  },
-  {
-   "id": "b2d0eb85119c",
-   "title": "30€ από 60€ (-50%) Φαγητό με Πλούσιο Μενού 2 Ατόμων, Απεριόριστο Κρασί & Live Μουσική, στο «Igodo» στο Περιστέρι.",
-   "url": "https://www.tsibato.gr/dd/40384/30-apo-60-50-fagito-me-plousio-menou-2-atomon-aperioristo-krasi-live-mousiki-sto",
-   "img": "https://www.tsibato.gr/img/4a/4a15f8e0f57d47f07e26428a-640.webp",
-   "shop": "Donedeals",
-   "category": "Φαγητό",
-   "subcategory": "Ποτά & Bars",
-   "price": 30.0,
-   "old_price": 60.0,
-   "drop": 50,
-   "votes": 0,
-   "published": "2026-12-08T20:26:00+02:00",
-   "expires": "14/12/2026",
-   "sources": [
-    "Tsibato"
-   ],
-   "source_count": 1,
-   "score": 36.5,
-   "why": "σε 1 site · -50% · λήγει σήμερα"
   },
   {
    "id": "33244af5abb6",
@@ -5686,34 +5686,13 @@
    "drop": 40,
    "votes": 0,
    "published": "2026-12-12T21:29:51+02:00",
-   "expires": "14/12/2026",
+   "expires": "16/12/2026",
    "sources": [
     "Tsibato"
    ],
    "source_count": 1,
-   "score": 36.0,
-   "why": "σε 1 site · -40% · λήγει σήμερα"
-  },
-  {
-   "id": "6d3450501f1d",
-   "title": "Γεύμα 2 Ατόμων με Ελεύθερη Επιλογή από μία πλούσια γκάμα εκλεκτών εδεσμάτων της ελληνικής γαστρονομίας «πειραγμένα» με σύγχρονες πινελιές, στον Εύοσμο!",
-   "url": "https://www.goldmall.gr/geuma-2-atomon-edem-mezedopwleio-68330",
-   "img": "https://www.goldmall.gr/portal-img/deal-tile/47/edem-21.jpg",
-   "shop": "ΕδΕΜ • Νεοκλασικό Καφέ Μεζεδοπωλείο",
-   "category": "Φαγητό",
-   "subcategory": "Εστιατόρια",
-   "price": 10.0,
-   "old_price": 20.0,
-   "drop": 50,
-   "votes": 0,
-   "published": "2026-12-12T21:29:51+02:00",
-   "expires": null,
-   "sources": [
-    "Goldmall"
-   ],
-   "source_count": 1,
-   "score": 35.0,
-   "why": "σε 1 site · -50%"
+   "score": 31.5,
+   "why": "σε 1 site · -40% · λήγει αύριο"
   },
   {
    "id": "6045f8af9ce9",
@@ -5733,7 +5712,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -5754,7 +5733,28 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
+   "why": "σε 1 site · -50%"
+  },
+  {
+   "id": "6d3450501f1d",
+   "title": "Γεύμα 2 Ατόμων με Ελεύθερη Επιλογή από μία πλούσια γκάμα εκλεκτών εδεσμάτων της ελληνικής γαστρονομίας «πειραγμένα» με σύγχρονες πινελιές, στον Εύοσμο!",
+   "url": "https://www.goldmall.gr/geuma-2-atomon-edem-mezedopwleio-68330",
+   "img": "https://www.goldmall.gr/portal-img/deal-tile/47/edem-21.jpg",
+   "shop": "ΕδΕΜ • Νεοκλασικό Καφέ Μεζεδοπωλείο",
+   "category": "Φαγητό",
+   "subcategory": "Εστιατόρια",
+   "price": 10.0,
+   "old_price": 20.0,
+   "drop": 50,
+   "votes": 0,
+   "published": "2026-12-12T21:29:51+02:00",
+   "expires": null,
+   "sources": [
+    "Goldmall"
+   ],
+   "source_count": 1,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -5775,7 +5775,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -5796,7 +5796,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -5817,7 +5817,7 @@
     "Goldmall"
    ],
    "source_count": 1,
-   "score": 35.0,
+   "score": 30.5,
    "why": "σε 1 site · -50%"
   },
   {
@@ -5838,7 +5838,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 30.0,
+   "score": 25.5,
    "why": "σε 1 site · -40%"
   },
   {
@@ -5859,7 +5859,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 29.5,
+   "score": 25.0,
    "why": "σε 1 site · -39%"
   },
   {
@@ -5880,7 +5880,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 26.5,
+   "score": 22.0,
    "why": "σε 1 site · -33%"
   },
   {
@@ -5901,7 +5901,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 24.5,
+   "score": 20.0,
    "why": "σε 1 site · -29%"
   },
   {
@@ -5922,7 +5922,7 @@
     "Happydeals"
    ],
    "source_count": 1,
-   "score": 20.5,
+   "score": 16.0,
    "why": "σε 1 site · -21%"
   }
  ]
