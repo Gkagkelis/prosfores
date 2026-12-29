@@ -265,7 +265,7 @@
  ],
  "https://www.migato.com/Images/Products/PAPA75-L03-1.png": [
   false,
-  "2026-12-17"
+  "2026-12-29"
  ],
  "https://www.happydeals.gr/image_deals/thumb/deals/2023/0712/16891542754973.jpg": [
   true,
@@ -673,7 +673,7 @@
  ],
  "https://www.tsibato.gr/img/60/603e9be368c207264afc0ba6-640.webp": [
   true,
-  "2026-12-22"
+  "2026-12-29"
  ],
  "https://www.happydeals.gr/image_deals/thumb/deals/2019/0808/15652614702957.jpg": [
   true,
@@ -864,8 +864,8 @@
   "2026-12-12"
  ],
  "https://assets.hionidis.com/media/catalog/product/2/9/29930_4_.jpg": [
-  true,
-  "2026-12-12"
+  false,
+  "2026-12-29"
  ],
  "https://www.e-tennis.gr/media/catalog/product/6/3/6315d287-63ab-4746-920b-75eefb6ca897.jpeg": [
   false,
@@ -945,7 +945,7 @@
  ],
  "https://www.dealway.gr/images/detailed/1/xtenisma2_z6ll-lf.jpg": [
   true,
-  "2026-12-19"
+  "2026-12-29"
  ],
  "https://www.tsibato.gr/img/f0/f01b1665d30d4c1a2157d38b-640.webp": [
   true,
@@ -1433,7 +1433,7 @@
  ],
  "https://www.finetsato.gr/images/photos/gunaikeia-putzama-me-koumpia-zebra-16726-rlkw.jpg": [
   false,
-  "2026-12-22"
+  "2026-12-29"
  ],
  "https://e-kellys.com/media/catalog/product/G/M/GMES-38005-ECRU-1_5.jpg": [
   false,
@@ -1461,7 +1461,7 @@
  ],
  "https://img.eobuwie.cloud/eob_product_1800w_1800h(b/e/4/3/be4342aca9537a5f09994733aa19ca72e995a6ac_15_8051523781350.jpg,jpg)/tsanta-patrizia-pepe-8b0074-e043-k103-mauro-8051523781350.jpg": [
   true,
-  "2026-12-22"
+  "2026-12-29"
  ],
  "https://www.tsibato.gr/img/9d/9df1e7fa2ec3f8fbc3dc00b7-640.webp": [
   true,
@@ -1473,7 +1473,7 @@
  ],
  "https://www.tsibato.gr/img/39/39091346475e13042d0c1d6d-640.webp": [
   true,
-  "2026-12-22"
+  "2026-12-29"
  ],
  "https://www.tsibato.gr/img/ae/ae4830f4c5e15b0070fbbe2b-640.webp": [
   true,
@@ -1805,7 +1805,7 @@
  ],
  "https://www.finetsato.gr/images/photos/gunaikeia-putzama-fleece-plus-size-15686-9po5.jpg": [
   false,
-  "2026-12-22"
+  "2026-12-29"
  ],
  "https://www.migato.com/Images/Products/MI623M-L06-1.png": [
   false,
@@ -1813,11 +1813,11 @@
  ],
  "https://www.tsibato.gr/img/26/2661fcaeee61cfe5176b7a8c-640.webp": [
   true,
-  "2026-12-22"
+  "2026-12-29"
  ],
  "https://www.tsibato.gr/img/0e/0ee2f27b76d15f699a06326b-640.webp": [
   true,
-  "2026-12-22"
+  "2026-12-29"
  ],
  "https://www.tsibato.gr/img/a4/a43e59b2e5709160c5bb3ee5-640.webp": [
   true,
@@ -1974,5 +1974,17 @@
  "https://www.tsibato.gr/img/75/7586c6c3521981e025b10bc0-640.webp": [
   true,
   "2026-12-28"
+ ],
+ "https://www.tsibato.gr/img/6e/6e54f8a3fef0c3ae62e657ae-640.webp": [
+  true,
+  "2026-12-29"
+ ],
+ "https://img.eobuwie.cloud/eob_product_1800w_1800h(f/c/a/9/fca96b869f9aa496117295e68772ba8a15bc56a6_21_0190231929925_KT.jpg,jpg)/tsanta-guess-hwgg9626720-roz-0190231929925.jpg": [
+  true,
+  "2026-12-29"
+ ],
+ "https://www.tsibato.gr/img/45/45a70e7908e9c7017d56f4ce-640.webp": [
+  true,
+  "2026-12-29"
  ]
 }
